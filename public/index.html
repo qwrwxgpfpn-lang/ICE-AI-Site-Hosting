@@ -169,6 +169,28 @@ header .btn{background:var(--ink);border-color:var(--ink)}
 #industries .tiles a{background:white;border:1px solid var(--line);border-radius:10px}
 #industries .tiles a:hover{background:var(--paper);border-color:var(--accent)}
 #sector .cover{background:var(--ink)}
+#sector .cover .consult{display:inline-block;background:white;color:var(--ink);padding:14px 21px;border-radius:7px;font-weight:bold;margin-top:10px}
+#sector .consult:hover,#sector .examples a:hover strong{text-decoration:underline;text-underline-offset:4px}
+#sector .cover p{max-width:62ch}
+#sector .overview h2{font-size:clamp(32px,3.2vw,48px);margin:10px 0 26px;letter-spacing:-.045em}
+#sector .examples{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-bottom:54px}
+#sector .examples a{display:flex;flex-direction:column;border-top:2px solid var(--accent);padding:18px 0 0}
+#sector .examples h3{font-size:23px;line-height:1.22;letter-spacing:-.025em}
+#sector .examples p{margin:12px 0 20px}
+#sector .examples strong{margin-top:auto;color:var(--accent)}
+#sector .pathway{background:var(--paper);padding:42px 0}
+#sector .pathway .ladder{margin-bottom:0;gap:0}
+#sector .phase{padding:0 10% 0 0}
+#sector .phase small{display:flex;align-items:center;gap:12px}
+#sector .phase small:after{content:"";flex:1;height:1px;background:#a4b9d3}
+#sector .phase p{margin-bottom:0}
+#sector .invite{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:46px 0}
+#sector .invite h2{margin-bottom:10px}
+#sector .invite p{margin:0;max-width:65ch}
+#sector .invite a{flex:none}
+#sector .overview{padding-top:44px}
+@media(max-width:780px){#sector .examples{grid-template-columns:1fr;gap:26px;margin-bottom:36px}#sector .phase{padding:0}#sector .phase p{margin:8px 0}#sector .invite{align-items:flex-start;flex-direction:column}#sector .cover .wrap{padding:26px 0 34px}}
+
 #sector .rung:nth-child(n){background:var(--paper);border-top-color:var(--accent)}
 #finder #tiers button{--tone:var(--accent);--tint:#edf3fb}
 #finder #ideas .idea.priority,#finder #ideas .idea>button[aria-pressed=true]{background:#edf3fb;border-color:var(--accent);color:var(--ink)}
@@ -333,6 +355,107 @@ const targets=[[0,3,8],[0,9,5],[3,12,14],[0,9,10],[9,12,15],[15,0,9]]
 let highlight=-1
 function paint(el,i){el.style.setProperty('--colour',colours[i]);el.style.setProperty('--wash',wash[i])}
 Array.from($('tiles').children).forEach(paint)
+const sectorProfiles=[
+  [
+    "When a fault returns on the next shift, how quickly can the team see what happened last time? AI can bring production records, quality findings and approved instructions into the same conversation.",
+    [
+      "Give the incoming supervisor a summary of repeat stops, open actions and maintenance work still to check.",
+      "Group defect reports by product and process step so engineers can spot recurring issues across shifts.",
+      "Help operators find the current work instruction and show the source and revision alongside each answer."
+    ],
+    [
+      "Record the line, stop time and reason consistently on one shift. Track how long handover takes.",
+      "Link shift notes to machine events and maintenance jobs so supervisors can trace a recurring stop.",
+      "Test AI summaries against the shift log. Check for missed incidents before introducing them on other lines."
+    ],
+    "a shift handover or quality review"
+  ],
+  [
+    "A client changes the brief, comments arrive in three places and the studio is already exporting files. AI can help producers track what changed and which assets still need approval.",
+    [
+      "Turn a client email into a draft brief and highlight missing formats, deadlines and approval contacts.",
+      "Bring comments together by version and flag conflicting requests for the account lead to resolve.",
+      "Compare files against channel requirements so the studio can catch missing sizes and incorrect formats before delivery."
+    ],
+    [
+      "Use a consistent brief and record which changes lead to another round of artwork.",
+      "Connect briefs, file versions and review comments so everyone can trace the latest decision.",
+      "Ask AI to flag unresolved changes before sign-off. Compare revision rounds across similar projects."
+    ],
+    "a brief or approval cycle"
+  ],
+  [
+    "From the first enquiry to a change in scope, important commitments can be buried in email. AI can help teams keep the client record current and give senior staff more time for advice.",
+    [
+      "Check documents against an intake list and draft one request for the information still needed.",
+      "Turn meeting notes into proposed actions with owners and dates for the client lead to confirm.",
+      "Compare new requests with the agreed scope so the engagement manager can discuss fees before work starts."
+    ],
+    [
+      "Agree what a complete client file contains and count the follow-ups needed to open one.",
+      "Link correspondence and signed terms to the right client record, with access limited to the engagement team.",
+      "Test AI checks on completed files. Review missed requirements before using them on new engagements."
+    ],
+    "a client onboarding or scope review"
+  ],
+  [
+    "A second visit can start with a missing detail on the first call. Give dispatchers and engineers a clearer view of the job, the site history and the work still outstanding.",
+    [
+      "Extract site details and access windows from enquiries and flag missing information before dispatch.",
+      "Draft a service report from the engineer’s notes, ready for them to confirm parts used and follow-up work.",
+      "Identify where engineers retype job details across apps and carry the same record through to invoicing."
+    ],
+    [
+      "Record the fault, access details and equipment ID on each job. Track avoidable return visits.",
+      "Connect the booking to equipment history, engineer notes and parts used on site.",
+      "Test whether AI can identify missing details before dispatch. Let the planner decide which jobs need a call."
+    ],
+    "a booking or repeat visit"
+  ],
+  [
+    "When a delivery misses its slot, the transport desk needs to know who is affected and what to do next. AI can help teams handle exceptions from dispatch through to invoicing.",
+    [
+      "Match signed receipts to consignments and flag missing signatures or quantity differences before billing.",
+      "Compare arrival estimates with booking windows and draft updates for customers at risk of a delay.",
+      "Check additional charges against bookings and collection times so the team can investigate discrepancies."
+    ],
+    [
+      "Capture promised slots and actual arrival times on one route. Count delays reported after the slot has passed.",
+      "Bring carrier updates and delivery bookings together using a common consignment reference.",
+      "Test AI alerts against previous journeys. Check how much warning planners get and how often alerts prove unnecessary."
+    ],
+    "a late delivery or invoice query"
+  ],
+  [
+    "A pattern in returns can reveal a problem with a product listing long before the next range review. AI can help trading and service teams connect customer feedback with the products people bought.",
+    [
+      "Group customer comments by product and size to distinguish a fit issue from a misleading description.",
+      "Compare dimensions, units and product claims across sales channels and flag inconsistencies for review.",
+      "Prepare replies using the latest order and carrier records, passing missing scans to the fulfilment team."
+    ],
+    [
+      "Record a reason against each returned item, keeping the customer’s own words alongside the category.",
+      "Connect return reasons to product variants and the listing customers saw when ordering.",
+      "Use AI to find recurring complaints. Test a revised description and compare return rates for that reason."
+    ],
+    "a product return or customer enquiry"
+  ]
+]
+function showOverview(i){
+const [[name,,d],...jobs]=list[i]
+const [intro,uses,path,topic]=sectorProfiles[i]
+const call='mailto:hello@ice-ai.co.uk?subject='+encodeURIComponent(name+' | Free 30-minute consultation')+'&body='+encodeURIComponent('I would like to discuss AI for '+name.toLowerCase()+'.\n\nThe process we want to improve is ...\n\nI am available ...')
+document.title='AI for '+name.toLowerCase()+' | ICE AI'
+$('sector').innerHTML=`<div class="cover"><div class="wrap"><a href="#industries">← All industries</a>${icon(d)}
+<h1>AI for ${name.toLowerCase()}</h1><p>${intro}</p>
+<a class="consult" href="${call}">Request a free 30-minute call ↗</a></div></div>
+<div class="overview">
+<div class="wrap"><small>${name}</small><h2>Common AI use cases</h2>
+<div class="examples">${jobs.map(([title],k)=>`<a href="#ai-for-${slug(name)}/${k+1}"><h3>${title}</h3><p>${uses[k]}</p><strong>View example →</strong></a>`).join('')}</div></div>
+<div class="pathway"><div class="wrap"><small>Digital maturity</small><h2>Where could you start?</h2>
+<div class="ladder">${path.map((step,n)=>`<div class="phase"><small>0${n+1} · ${['Standardise','Connect','Apply AI'][n]}</small><p>${step}</p></div>`).join('')}</div></div></div>
+<div class="wrap invite"><div><h2>Which process is worth improving?</h2><p>Bring ${topic} to a free 30-minute call. We’ll talk through where time is lost, what data you have and how you could measure an improvement.</p></div><a class="btn" href="${call}">Request a consultation ↗</a></div></div>`
+}
 function showStory(i,k){
 let [[name,desc,d],...jobs]=list[i]
 let [title,sample,process,result,measure]=jobs[k]
@@ -340,7 +463,7 @@ let [headline,problem,test,rule]=stories[i*3+k]
 let target=targets[i][k],group=groups[i*6+Math.floor(target/3)],ideas=group[1+target%3]
 document.title=title+' | AI for '+name+' | ICE AI'
 paint($('sector'),i)
-$('sector').innerHTML=`<div class="cover"><div class="wrap"><a href="#industries">← All industries</a>${icon(d)}<h1>AI for ${name.toLowerCase()}</h1><p>${desc}</p></div></div>
+$('sector').innerHTML=`<div class="cover"><div class="wrap"><a href="#ai-for-${slug(name)}">← ${name} overview</a>${icon(d)}<h1>AI for ${name.toLowerCase()}</h1><p>${desc}</p></div></div>
 <div class="wrap story"><small>Illustrative case studies · Choose a challenge</small><div id="caseTabs" class="tabs"></div>
 <div id="caseBody"><div class="split"><div><small>0${k+1} / ${group[0]}</small><h2>${headline}</h2><p>${problem}</p></div>
 <aside><small>Illustrative scenario</small><p>${sample}</p></aside></div>
@@ -348,7 +471,7 @@ $('sector').innerHTML=`<div class="cover"><div class="wrap"><a href="#industries
 <div class="ladder">${levels.map((level,n)=>`<div class="rung"><small>0${n+1} · ${level}</small><h3>${startingPoints[i*3+k][n]}</h3><p>${ideas[n+1]}.</p><a href="#demo-${i}-${k}-${n}">Explore this stage →</a></div>`).join('')}</div>
 <div class="split"><div><h3>How to run a pilot</h3><p>${test}</p></div><aside><small>Example outcome for review</small><p>${result}</p></aside></div>
 <div class="pilot"><div><small>What to measure</small><strong>${measure}</strong></div><div><small>Decision rule</small><p>${rule}</p></div></div>
-<div class="actions"><a class="btn" href="mailto:hello@ice-ai.co.uk?subject=${encodeURIComponent(name+' pilot — '+title)}">Discuss this pilot ↗</a><a href="#industries">Explore other industries →</a></div></div></div>`
+<div class="actions"><a class="btn" href="mailto:hello@ice-ai.co.uk?subject=${encodeURIComponent(name+' pilot — '+title)}">Discuss this pilot ↗</a><a href="#ai-for-${slug(name)}">Back to ${name} →</a></div></div></div>`
 options('caseTabs',jobs.map(r=>r[0]),k,x=>{if(k!==x)location.hash='ai-for-'+slug(name)+'/'+(x+1)})
 animate($('caseBody'))
 }
@@ -357,8 +480,10 @@ let hash=location.hash.slice(1),[section,page]=hash.split('/'),i=list.findIndex(
 document.querySelector('main').hidden=i>=0
 $('sector').hidden=i<0
 if(i>=0){
-showStory(i,['1','2','3'].includes(page)?Number(page)-1:0)
-if(page)$('caseTabs').scrollIntoView({block:'start'});else scrollTo(0,0)
+if(['1','2','3'].includes(page)){
+showStory(i,Number(page)-1)
+$('caseTabs').scrollIntoView({block:'start'})
+}else{showOverview(i);scrollTo(0,0)}
 }else{
 document.title='ICE AI | Identify. Create. Execute.'
 let match=hash.match(/^demo-([0-5])-([0-2])(?:-([0-2]))?$/)
