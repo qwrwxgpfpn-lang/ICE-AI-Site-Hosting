@@ -1,398 +1,345 @@
-<!doctype html>
-<html lang="en-GB">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="ICE AI helps UK manufacturers find worthwhile AI opportunities, build a sound business case and put practical solutions to work."
-    />
-    <meta name="theme-color" content="#f5f3ec" />
-    <title>ICE AI | Make AI pay its way</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="preload" as="image" href="assets/ice-ai-manufacturing-process-v2.png" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="site-config.js" defer></script>
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="color-scheme" content="only light"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ICE AI | AI consultancy and implementation</title><style>
+*{box-sizing:border-box}body{margin:0;color:#081c39;font:1rem/1.55 Arial,sans-serif;--blue:#0958ed}a{color:inherit;text-decoration:none}header,nav,.row,.actions{display:flex;align-items:center;justify-content:space-between;gap:2.4vw}header,section,footer{width:min(88%,1260px);margin:auto}header{height:84px;font-size:.95rem;font-weight:500}.logo{font:bold 1.65rem Arial;letter-spacing:-.06em;display:flex;align-items:center;gap:10px}nav a:hover,summary:hover{color:var(--blue)}.btn,button{display:inline-block;font:600 .96rem Arial;padding:17px 24px;border-radius:8px;background:var(--blue);color:white;cursor:pointer;border:1px solid transparent}.btn:hover,button:hover{filter:brightness(.9)}header .btn{padding:14px 21px;background:#091e3d}.alt,button{background:transparent;color:inherit;border-color:#adbed4}.sky{background:linear-gradient(110deg,#f6faff 15%,#e0efff);overflow:hidden;border-block:1px solid #dce8f6}.hero{position:relative;padding:clamp(72px,7vw,110px) 0}.art{position:absolute;width:56%;right:-6%;top:50%;transform:translateY(-50%);pointer-events:none}h1,h2,h3,p{margin:0}h1,h2{font-weight:550;line-height:1.04;letter-spacing:-.065em}h1{font-size:clamp(3rem,5.35vw,5rem);margin:23px 0}span,small{color:var(--blue)}small{font:600 .875rem/1.4 monospace;text-transform:uppercase;letter-spacing:.095em}p{color:#475b74;font-size:1.1rem;max-width:52ch;margin:16px 0}.hero p{width:49%;font-size:clamp(1.1rem,1.43vw,1.32rem);max-width:48ch}.actions{justify-content:flex-start;gap:14px;margin-top:32px;flex-wrap:wrap}section{padding:82px 0}h2{font-size:clamp(2.4rem,4vw,4rem);margin:16px 0 26px}h3,summary{font-size:1.4rem;letter-spacing:-.035em;font-weight:600}.row{align-items:start;gap:7%}.row>*{flex:1;min-width:0}details,article{border-top:1px solid #ccd9e8;padding:21px 0}summary{cursor:pointer;list-style:none}summary:after{content:'+';float:right;color:var(--blue)}details[open] summary:after{content:'-'}summary::-webkit-details-marker{display:none}.dark{background:#081e40;color:white}.dark p{color:#c4d5ed}.dark small{color:#81baff}button{padding:12px 16px}button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}#example{margin-top:32px;background:#edf5ff;padding:36px;border-radius:12px}footer{padding:32px 0;display:flex;gap:24px;flex-wrap:wrap}footer a{text-decoration:underline}
+@media(max-width:900px){nav{display:none}.hero .btn{padding:14px}.art{right:-9%}}@media(max-width:740px){header{height:68px}.logo{font-size:1.3rem}header .btn{padding:12px}.hero,section{padding:48px 0}.hero{padding-bottom:0}.hero p{width:100%}h1{font-size:9.45vw}.art{display:block;position:relative;transform:none;top:auto;right:0;width:108%;margin:-2% -4% -3%}.row{display:block}.actions{gap:8px}.btn,button{font-size:.89rem}.row>div+div{margin-top:28px}#example{padding:24px}small{font-size:.81rem}}
+</style><style>
+#finder{padding-bottom:72px}
+#finder #ideas .idea>button{width:auto;min-width:80px;min-height:42px;padding:10px 13px;font-size:15px;font-weight:bold;background:#1748bd;color:white;border:1px solid #1748bd;border-radius:11px;box-shadow:0 3px 9px #1048ba1a}
+#finder #ideas .idea>button[aria-pressed=true]{background:#c9f5df;color:#103c2c;border-color:#58b18e}
+#finder .saveHint{margin:10px 0 14px;font-size:15px;border-left:3px solid #14654f;padding-left:10px}
+#finder #ideas .idea.priority{border-left:4px solid #11a077;padding-left:12px;background:#f1fcf7}
+.sky:has(.hero){background:linear-gradient(115deg,#f2f8ff,#d5eaff 78%,#cdf5ef)}
+.sky:has(.hero) span{color:#123da7}
+.sky:has(#delivery){background:#e5f7f1}
+.dark:has(#services){background:#102341;color:white}
+#services :is(h2,h3,p,small){color:white}
+#services .row{display:grid;grid-template-columns:1fr 1fr;gap:22px 54px}
+#services article{border-color:#61718f}
+#services article h3:before{content:"";display:inline-block;background:#74ead1;width:10px;height:10px;margin:0 12px 3px 0;border-radius:50%}
+#services article p{margin-bottom:0}
+#industries .tiles a{border-top:4px solid var(--colour);background:linear-gradient(145deg,var(--wash),white 84%);transition:.25s}
+#industries .tiles a:hover{transform:translateY(-4px)}
+#industries .tiles svg{color:var(--colour)}
+#sector{width:100%;padding:0;--colour:#154ccd;--wash:#edf4ff}
+#sector .wrap{width:min(90%,1240px);margin:auto}
+#sector .cover{background:linear-gradient(118deg,#0b1b36 15%,var(--colour));color:white;overflow:hidden}
+#sector .cover :is(p,small,a,h1){color:white}
+#sector .cover .wrap{position:relative;padding:36px 0 50px}
+#sector .cover svg{width:250px;height:250px;position:absolute;right:6%;top:16%;opacity:.17;transform:rotate(-10deg);stroke-width:.7}
+#sector .cover h1{font-size:clamp(38px,5vw,75px);max-width:80%;margin:28px 0 10px}
+#sector .cover p{width:70%;font-size:19px}
+#sector .story{padding:38px 0 70px}
+#sector .tabs{scroll-margin-top:28px;display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 30px}
+#sector button{background:white;color:#152234;border:1px solid #abbaca}
+#sector button[aria-pressed=true],#sector .btn{background:var(--colour);color:white;border-color:var(--colour)}
+#sector .split h2{margin:14px 0;font-size:clamp(30px,3.5vw,50px)}
+#sector .split{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:36px;margin-bottom:38px}
+#sector aside{background:var(--wash);padding:26px;border-radius:16px;border-left:5px solid var(--colour)}
+#sector aside p{margin:10px 0;font-size:20px;line-height:1.5}
+#sector .ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:20px 0 40px}
+#sector .rung{padding:24px;display:flex;flex-direction:column;border:1px solid #dbe1e7;border-top:5px solid #ba580e;border-radius:14px;background:#fff9ef}
+#sector .rung:nth-child(2){background:#f0f5ff;border-top-color:#204f9d}
+#sector .rung:last-child{background:#ecfbf4;border-top-color:#00775e}
+#sector .rung h3{margin:8px 0;font-size:24px}
+#sector .rung p{font-size:17px;margin:6px 0 18px}
+#sector .rung a{margin-top:auto;font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+#sector .pilot{display:grid;grid-template-columns:1fr 1fr;gap:36px;background:#102341;color:white;padding:32px;border-radius:16px}
+#sector .pilot p,#sector .pilot small{color:white}
+#sector .pilot p{margin:8px 0 0}
+#sector .pilot strong{display:block;font-size:22px;margin-top:6px}
+#sector .actions{margin:24px 0}
+@media(max-width:780px){#services .row,#sector .split,#sector .ladder,#sector .pilot{grid-template-columns:1fr;gap:16px}#sector .cover svg{display:none}#sector .cover p,#sector .cover h1{width:100%;max-width:none}#sector .tabs button{flex:1;padding:10px 6px;font-size:14px}#sector .pilot{padding:22px}#finder #ideas .idea>button{min-width:65px;padding:9px 6px}}
+</style>
+<header><a class="logo" href="#"><svg width="36" height="38" viewBox="0 0 36 38"><path fill="#204f9d" d="M1 10 18 0 35 10 18 20ZM1 14 18 24 35 14V21L18 31 1 21Z"/></svg>ICE AI</a><nav><a href="#finder">Opportunity finder</a><a href="#scan">ICE Scan</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#delivery">Delivery options</a></nav><a class="btn" href="#contact">Speak to a consultant</a></header>
+<main><div class="sky"><section class="hero"><small>AI consultancy &amp; implementation</small><h1>AI for better<br><span>business operations</span></h1><p>We help teams identify where AI and automation can reduce costs, improve quality or save time. We build and test solutions with the people who use them, so you can judge the return before investing further.</p><div class="actions"><a class="btn" href="#finder">Explore opportunities →</a><a class="btn alt" href="#industries">View industry examples</a></div><svg class="art" viewBox="0 0 660 600" aria-hidden="true"><defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#85afe6"/></pattern><linearGradient id="glass" x2="1" y2=".6"><stop stop-color="white"/><stop offset=".5" stop-color="#c1e2ff"/><stop offset="1" stop-color="#639aff"/></linearGradient><linearGradient id="edge"><stop stop-color="#4281fc"/><stop offset=".48" stop-color="#98efff"/><stop offset=".52" stop-color="#125aff"/><stop offset="1" stop-color="#0032ad"/></linearGradient><filter id="blur" x="-60%" width="220%" y="-100%" height="300%"><feGaussianBlur stdDeviation="19"/></filter><pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0V31" fill="none" stroke="white" opacity=".55"/></pattern></defs><rect width="660" height="600" fill="url(#dots)" opacity=".55"/><ellipse cx="335" cy="468" rx="187" ry="61" fill="#2776f5" opacity=".37" filter="url(#blur)"/><g transform="translate(330 396) scale(1 .55) rotate(45)"><rect x="-170" y="-170" width="340" height="340" rx="23" fill="#095ffa" opacity=".4" filter="url(#blur)"/><rect x="-149" y="-149" width="340" height="340" rx="23" fill="url(#edge)" stroke="white" stroke-width="3"/><rect x="-150" y="-150" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-151" y="-151" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-152" y="-152" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-153" y="-153" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-154" y="-154" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-155" y="-155" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-156" y="-156" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-157" y="-157" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-158" y="-158" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-159" y="-159" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-160" y="-160" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-161" y="-161" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-162" y="-162" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-163" y="-163" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-164" y="-164" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-165" y="-165" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-166" y="-166" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-167" y="-167" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-168" y="-168" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-169" y="-169" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-170" y="-170" width="340" height="340" rx="23" fill="url(#glass)" stroke="white" stroke-width="3"/><rect x="-168" y="-168" width="336" height="336" rx="22" fill="url(#grid)"/><path d="M-145 -60H-54V60H145M-120 100H25V-100H140" stroke="white" stroke-width="5" fill="none"/></g><g transform="translate(330 292) scale(1 .55) rotate(45)"><rect x="-170" y="-170" width="340" height="340" rx="23" fill="#095ffa" opacity=".4" filter="url(#blur)"/><rect x="-149" y="-149" width="340" height="340" rx="23" fill="url(#edge)" stroke="white" stroke-width="3"/><rect x="-150" y="-150" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-151" y="-151" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-152" y="-152" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-153" y="-153" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-154" y="-154" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-155" y="-155" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-156" y="-156" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-157" y="-157" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-158" y="-158" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-159" y="-159" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-160" y="-160" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-161" y="-161" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-162" y="-162" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-163" y="-163" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-164" y="-164" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-165" y="-165" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-166" y="-166" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-167" y="-167" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-168" y="-168" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-169" y="-169" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-170" y="-170" width="340" height="340" rx="23" fill="#1163ff" stroke="white" stroke-width="3"/><rect x="-168" y="-168" width="336" height="336" rx="22" fill="url(#grid)"/><path d="M-145 -60H-54V60H145M-120 100H25V-100H140" stroke="white" stroke-width="5" fill="none"/></g><g transform="translate(330 188) scale(1 .55) rotate(45)"><rect x="-170" y="-170" width="340" height="340" rx="23" fill="#095ffa" opacity=".4" filter="url(#blur)"/><rect x="-149" y="-149" width="340" height="340" rx="23" fill="url(#edge)" stroke="white" stroke-width="3"/><rect x="-150" y="-150" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-151" y="-151" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-152" y="-152" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-153" y="-153" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-154" y="-154" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-155" y="-155" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-156" y="-156" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-157" y="-157" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-158" y="-158" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-159" y="-159" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-160" y="-160" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-161" y="-161" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-162" y="-162" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-163" y="-163" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-164" y="-164" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-165" y="-165" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-166" y="-166" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-167" y="-167" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-168" y="-168" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-169" y="-169" width="340" height="340" rx="23" fill="url(#edge)" stroke="none" stroke-width="3"/><rect x="-170" y="-170" width="340" height="340" rx="23" fill="url(#glass)" stroke="white" stroke-width="3"/><rect x="-168" y="-168" width="336" height="336" rx="22" fill="url(#grid)"/><rect x="-121" y="-121" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/><rect x="-121" y="-35" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/><rect x="-121" y="51" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/><rect x="-35" y="-121" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/><rect x="-35" y="-35" width="70" height="70" rx="10" fill="#0055fc" stroke="white" stroke-width="3"/><rect x="-35" y="51" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/><rect x="51" y="-121" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/><rect x="51" y="-35" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/><rect x="51" y="51" width="70" height="70" rx="10" fill="#ffffff99" stroke="white" stroke-width="3"/></g><path d="M107 188V399M553 188V399M330 321V527" stroke="#106fff" stroke-dasharray="5 5"/><path d="M39 334 231 228 447 347 619 252" stroke="#00afff" fill="none" stroke-width="2"/><circle cx="39" cy="334" r="7" stroke="white" stroke-width="3" fill="#015dff"/><circle cx="231" cy="228" r="7" stroke="white" stroke-width="3" fill="#015dff"/><circle cx="447" cy="347" r="7" stroke="white" stroke-width="3" fill="#015dff"/><circle cx="619" cy="252" r="7" stroke="white" stroke-width="3" fill="#015dff"/></svg></section></div>
+<style>
+body{color:#091c34;--blue:#073da8}p,small,span{color:#192e47}.sky{background:linear-gradient(110deg,white 45%,#edf6ff)}.dark p,.dark small,.lab small,.lab p,.lab span{color:white}.lab{background:#081b36;color:white;padding:32px;border-radius:20px;background-image:radial-gradient(#ffffff18 1px,transparent 1px);background-size:20px 20px}.tiles,.tracks,.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tiles a,.cases article{border:1px solid #bdccdc;border-radius:15px;padding:26px;background:white}.tiles a:hover{border-color:#073da8;box-shadow:0 8px 24px #17385417}.tiles svg,#sector svg{width:42px;height:42px;margin-bottom:20px}.lab button{color:white;background:#102c50;border-color:#859cb6}.lab button[aria-pressed=true],.lab .run{background:#83f6db;color:#051f32;border-color:#83f6db}.lab .actions{margin:12px 0 24px;gap:8px}.tracks{gap:48px;padding:24px 0}.node{background:#102b4b;border:1px solid #587493;border-radius:14px;padding:22px;position:relative;transition:.35s}.node p{font-size:1rem;margin-bottom:0}.node.active{border-color:#83f6db;box-shadow:0 0 24px #65fada30}.node.active small{color:#95ffe7}.node:not(:last-child):after{content:'';position:absolute;top:50%;left:100%;width:49px;height:2px;background:#7590af}.node.active:not(:last-child):before{content:'';position:absolute;top:calc(50% - 4px);left:100%;width:10px;height:10px;border-radius:100%;background:#92ffe6;box-shadow:0 0 12px cyan;z-index:2;animation:pulse 1s linear infinite}@keyframes pulse{to{transform:translateX(40px)}}.lab hr{border:0;border-top:1px solid #536883;margin:24px 0}.lab a,.cases a{text-decoration:underline;font-weight:bold}.cases article{display:flex;flex-direction:column;gap:14px}.cases p{margin:0;font-size:1rem}.cases a{margin-top:auto}#sector h1{max-width:18ch}#sector h2{margin-top:60px}#finder{padding-top:54px}#sector .actions{margin-bottom:32px}.lab button:hover{border-color:white}.lab .run{padding:16px 26px}.lab strong{color:#91ffe7}#metric{display:inline-block;margin:14px 0 14px 20px}#metric input{vertical-align:middle;accent-color:#84ffe0}#sector[hidden],main[hidden]{display:none}#sector p{max-width:65ch}
+@media(max-width:1000px){nav{display:none}.tiles,.cases,.tracks{grid-template-columns:1fr}.lab{padding:18px}.node:not(:last-child):after{left:50%;top:100%;height:49px;width:2px}.node.active:not(:last-child):before{left:calc(50% - 4px);top:100%;animation-name:down}@keyframes down{to{transform:translateY(40px)}}#metric{margin-left:0}.lab button{padding:11px}.tracks{padding-top:0}}@media(prefers-reduced-motion:reduce){.node:before{animation:none!important}}
+</style>
+<style>
+:root{color-scheme:only light;background:#fff}
+body{background:#fff;color:#131516;--blue:#181b1a}
+.sky,.dark,.lab,.tiles a,.cases article,.node,.node.active{background:#fff;color:#131516}
+.sky,.dark{border-block:1px solid #dedfdf}
+.lab{border:1px solid #bfc6c3;box-shadow:0 10px 36px #12191509}
+body :is(p,span,small,summary,summary:after),.dark :is(p,small),.lab :is(small,p,span,strong,label,output,a),.node.active small{color:#232625}
+body small{font:700 .85rem/1.5 Arial,sans-serif;letter-spacing:.065em}
+h1,h2{letter-spacing:-.045em;line-height:1.1}h3{letter-spacing:-.02em;line-height:1.3}
+header .btn,.btn,.lab button[aria-pressed=true],.lab .run{color:#fff;background:#161918;border-color:#161918}
+.btn.alt,.lab button{color:#161918;background:white;border-color:#858c89}
+.lab button:hover,.btn:hover{filter:none;background:#333936;color:white;border-color:#333936}
+.node{background:#f6f7f6;border-color:#b9bfbc}
+.node.active{background:#e5eef9;border-color:#204f9d;box-shadow:none}
+.node:not(:last-child):after{background:#767e79}
+.node.active:not(:last-child):before{background:#204f9d;box-shadow:0 0 0 4px #00734922}
+#metric input{accent-color:#204f9d}
+.lab hr{border-color:#c9cdcb}
+.tiles a:hover{border-color:#222}
+:focus-visible{outline:3px solid #204f9d;outline-offset:4px}
+</style>
+<style>
+#finder{width:min(94%,1390px);padding:50px 0}#finder h2{font-size:clamp(32px,4vw,54px);margin:10px 0 20px}
+#finder button{background:white;color:#171918;border:1px solid #cbd0d2;transition:.22s;font-size:15px;line-height:1.25}
+#finder button:hover{border-color:#204f9d;transform:translateY(-2px)}
+#finder button[aria-pressed=true],#finder .solid{background:#161919;color:white;border-color:#161919}
+#setup{max-width:880px;margin:auto;text-align:center}#setup p{margin:12px auto}#domain{display:flex;max-width:590px;margin:24px auto 12px;border:1px solid #aab1b7;border-radius:14px;padding:6px;box-shadow:0 8px 34px #12386210}
+#domain input{flex:1;min-width:0;font:inherit;padding:10px;border:0;background:white;color:#171918}
+#chooser,#sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px auto 26px}#sizes{grid-template-columns:repeat(4,1fr)}#chooser svg{width:27px;vertical-align:middle;margin-right:10px}#sizes b{display:block;margin-bottom:5px}
+#finder [hidden]{display:none!important}.maphead,.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#workspace{display:grid;grid-template-columns:1.08fr 1fr;border:1px solid #d7dce3;border-radius:22px;overflow:hidden;margin-top:18px}
+#network{position:relative;background:radial-gradient(#b9cde2 0.7px,transparent 1px) 0 0/17px 17px,radial-gradient(ellipse,#dfedff,white 74%);min-height:480px}
+#network svg{width:100%;height:100%;position:absolute;inset:0;overflow:visible}
+#network path{stroke:#a2bada;fill:none;vector-effect:non-scaling-stroke;stroke-width:1.5}
+#network .live{stroke:#204f9d;stroke-width:3;stroke-dasharray:9 5;animation:stream 1s linear infinite}
+@keyframes stream{to{stroke-dashoffset:-28}}
+#network button,#hub{position:absolute;translate:-50% -50%;width:30%;padding:14px 5px;box-shadow:0 8px 24px #142c5212;border-radius:15px;overflow-wrap:anywhere}
+#network button[aria-pressed=true]{box-shadow:0 0 0 4px #a7ccff,0 10px 28px #145bff30}
+#hub{left:50%;top:50%;text-align:center;background:white;border:2px solid #204f9d;box-shadow:0 0 0 9px #478bff16,0 0 0 20px #478bff0d;font-weight:bold;line-height:1.25}
+#hub small{display:block;font-size:11px;margin-top:6px}
+#panel{padding:clamp(16px,2vw,32px);border-left:1px solid #d9dfe6;background:white}
+#panel h3{font-size:28px;margin:5px 0 16px}
+#tiers{display:flex;gap:6px;margin:10px 0 18px}#tiers button{flex:1;padding:11px 4px}
+#ideas{display:grid;gap:10px}.idea{display:flex;gap:10px;align-items:start;padding:14px 0;border-top:1px solid #d9dfe6}
+.idea p,#finder #scope{font-size:16px;line-height:1.4;margin:4px 0}.idea div{flex:1}#finder .idea button{font-size:20px;padding:5px;width:38px}
+#scope{padding:14px;background:#f0f6fe;border-radius:10px}#saved{margin-top:24px}
+.enter{animation:enter .4s ease-out}@keyframes enter{from{opacity:0;transform:translateY(10px)}}
+@media(max-width:950px){#workspace{grid-template-columns:1fr}#network{min-height:360px}#panel{border-left:none;border-top:1px solid #ddd}#chooser,#sizes{grid-template-columns:repeat(2,1fr)}#finder button{padding:10px 6px;font-size:14px}#chooser svg{display:block;margin:0 auto 6px}#network button,#hub{font-size:13px}#hub small{font-size:10px}#network button{padding:10px 2px}}
+@media(prefers-reduced-motion:reduce){#network .live,.enter{animation:none}}
+</style>
+<style>
+#finder{--ink:#171d26;--accent:#204f9d;--pale:#f1f6ff}
+#finder #network{background:radial-gradient(#b8cde7 .8px,transparent .9px) 0 0/18px 18px,radial-gradient(ellipse at 40% 36%,#e6eeff,transparent 60%),radial-gradient(ellipse at 70% 75%,#e5eef9,transparent 58%),#fcfdff}
+#network button:before{display:block;content:attr(data-num);font-size:11px;letter-spacing:.1em;margin-bottom:5px}
+#network button[data-count]:after{content:attr(data-count);position:absolute;top:-9px;right:-6px;border-radius:20px;background:#e5eef9;color:#101f1a;padding:4px 8px;border:2px solid white}
+#network #hub{border-color:var(--accent);box-shadow:0 0 0 10px #ffffff88,0 0 0 11px #b9d4ed,0 0 0 26px #ffffff5e}
+#network .live{stroke:var(--accent)}
+#finder #network button[aria-pressed=true]{background:var(--ink);box-shadow:0 0 0 3px var(--accent),0 10px 30px #1d354619}
+#finder #tiers button{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;padding:12px 9px;line-height:1.3;font-weight:400;color:#191d23;background:white;min-width:0;border:1px solid #d4d9de}
+#finder #tiers button b{font-size:15px}#tiers i{display:flex;gap:3px;align-items:end;height:16px;margin-bottom:4px}
+#tiers i em{width:6px;background:#d9dfe5;border-radius:2px;height:6px}
+#tiers i em:nth-child(2){height:11px}#tiers i em:last-child{height:16px}
+#tiers button:first-child{--tone:#bb5900;--tint:#fff6e9}#tiers button:nth-child(2){--tone:#285bc8;--tint:#eef4ff}#tiers button:last-child{--tone:#00775e;--tint:#eafbf4}
+#tiers i em:first-child,#tiers button:nth-child(n+2) em:nth-child(2),#tiers button:last-child em{background:var(--tone)}
+#finder #tiers button[aria-pressed=true]{border-color:var(--tone);box-shadow:inset 0 0 0 1px var(--tone);background:var(--tint)}
+#finder #panel{padding:24px}#finder .idea{padding:11px 0}#ideas{gap:0}
+#finder .idea>button{border-radius:50%;font-size:20px;color:#121a26;background:white;flex:none}
+#finder .idea>button[aria-pressed=true]{background:#baf3dc;border-color:#61c5a1}
+#finder button.compare{font-size:14px;width:auto;border:none;background:transparent;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+#finder #invite,#finder #explore,.hero .btn:not(.alt),#finder #request{background:#164ed2;color:white;border-color:#164ed2}
+#finder #invite{width:100%;margin-top:12px;padding:15px}
+#finder #invite:disabled{background:white;color:#30343a;border:1px dashed #aab3bd;cursor:default;transform:none}
+#finder dialog{width:min(92vw,650px);max-height:90dvh;padding:clamp(18px,3vw,34px);border:none;border-radius:20px;color:#171918;background:white}
+#finder dialog::backdrop{background:#08162975;backdrop-filter:blur(5px)}
+#drawer p{font-size:16px;max-width:none;margin:8px 0 16px}#drawer h3{font-size:26px}
+#drawer .step{padding:14px 0 14px 20px;border-left:3px solid #cd6c20;margin:14px 0}#drawer .step:nth-child(2){border-color:#204f9d}#drawer .step:last-child{border-color:#00775e}
+#drawer input{width:100%;padding:13px;border-radius:9px;border:1px solid #959da7;font:inherit;margin:6px 0 12px}
+#finder #request{width:100%}#drawer .note{font-size:14px}#finder #close{border:0;font-size:24px;padding:4px 9px}
+#finder #saved{margin:10px 0;max-height:28vh;overflow:auto}#finder #saved h3{font-size:18px}#finder #saved small{font-size:11px}
+#finder #saved .idea>button{width:34px}#drawer form{border-top:1px solid #d7dce3;padding-top:18px}
+#direct{margin-bottom:68px;border-left:5px solid #204f9d;padding:10px 26px}#direct h2{font-size:clamp(28px,3vw,40px);margin:0 0 8px}#direct p{max-width:66ch}#direct .btn{background:#204f9d}
+#chooser button svg{stroke:#204f9d}#chooser button[aria-pressed=true] svg{stroke:white}
+@media(max-width:560px){#finder #panel{padding:13px}#finder #tiers button{font-size:12px;padding:9px 6px}#finder #tiers button b{font-size:13px}#network button:before{display:none}#finder #network button{font-size:12px}}
+</style>
+<style>
+:root{--ink:#102742;--accent:#204f9d;--paper:#f3f6fa;--line:#ccd7e4}
+body{color:var(--ink);--blue:var(--accent)}
+body p,#finder p{color:#40546b}
+body small,#finder small,#sector small{color:var(--accent)}
+.sky:has(.hero){background:linear-gradient(110deg,#f7f9fc,#e6edf6)}
+.sky:has(.hero) span{color:var(--accent)}
+.hero h1{font-size:clamp(32px,4.42vw,65px);letter-spacing:-.05em}
+.hero .art{filter:saturate(.66)}
+.hero .actions{max-width:52%}
+.btn,header .btn,#direct .btn,#finder #explore,#finder #invite:enabled,#finder #request,.hero .btn:not(.alt),#finder #ideas .idea>button{background:var(--accent);border-color:var(--accent);color:white;box-shadow:none}
+header .btn{background:var(--ink);border-color:var(--ink)}
+.btn.alt{background:transparent;color:var(--ink);border-color:#95a8bd}
+.btn:hover,.hero .btn:hover,#direct .btn:hover{background:#142e52;color:white}
+.sky:has(#delivery),.dark:has(#services){background:var(--paper);color:var(--ink);border-color:var(--line)}
+#services :is(h2,h3){color:var(--ink)}#services p{color:#40546b}#services small{color:var(--accent)}
+#services article{border-color:var(--line)}#services article h3:before{display:none}
+#direct,#finder .saveHint,#drawer .step:nth-child(n){border-color:var(--accent)}
+#industries .tiles a,#sector{--colour:var(--accent)!important;--wash:var(--paper)!important}
+#industries .tiles a{background:white;border:1px solid var(--line);border-radius:10px}
+#industries .tiles a:hover{background:var(--paper);border-color:var(--accent)}
+#sector .cover{background:var(--ink)}
+#sector .rung:nth-child(n){background:var(--paper);border-top-color:var(--accent)}
+#finder #tiers button{--tone:var(--accent);--tint:#edf3fb}
+#finder #ideas .idea.priority,#finder #ideas .idea>button[aria-pressed=true]{background:#edf3fb;border-color:var(--accent);color:var(--ink)}
+#finder #chooser button[aria-pressed=true],#finder #sizes button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+#finder #chooser button[aria-pressed=true] span{color:white}
+@media(max-width:740px){.hero h1{font-size:8.8vw}.hero .actions{max-width:100%}header .btn{font-size:14px;padding:11px 12px}h2{font-size:clamp(29px,7vw,38px)}}
+</style><section id="finder">
+<div id="setup"><small>ICE · Opportunity finder</small><h2>Find opportunities in your industry</h2><p>Choose your industry and team size to explore examples by business function. Save relevant ideas to build a free report with a suggested first test for each.</p>
+<form id="domain"><input id="url" aria-label="Company website" placeholder="Your company website" autocomplete="url"><button class="solid">Suggest industry →</button></form>
+<div id="hint" role="status">Optional. We use words in your domain name only. Or choose your industry below.</div>
+<div id="chooser"></div><b>Organisation size</b><div id="sizes"></div>
+<button id="explore" class="solid">Explore opportunities →</button><p id="warn" role="status"></p></div>
+<div id="mapView" hidden><div class="maphead"><div><small>ICE · Opportunity map</small><h2 id="maptitle"></h2></div><div class="bar"><button id="edit">Edit business profile</button><button id="bookmarks">Shortlist (0)</button></div></div>
+<div id="workspace"><div id="network"></div><div id="panel"><small>Select a business function</small><h3 id="functionName"></h3><b>How does this team work today?</b><div id="tiers"></div><small id="direction"></small><p class="saveHint"><b>Build your free report</b> · Select <strong>+ Add</strong> beside any idea to save it.</p><div id="ideas" aria-live="polite"></div><button id="invite"></button></div></div>
+<dialog id="drawer" aria-labelledby="drawerTitle"><div class="bar"><small>ICE · Opportunity finder</small><button id="close" aria-label="Close">×</button></div><h3 id="drawerTitle"></h3><div id="pathView" hidden></div><div id="reportView"><p>Review your ideas and get a first test for each one, tailored to your team size.</p><div id="saved"></div><form id="requestForm"><label for="email"><b>Work email</b></label><input type="email" id="email" required autocomplete="email" maxlength="254" placeholder="you@company.co.uk"><p class="note" id="disclosure"></p><button id="request" class="solid"></button><p role="status" id="response"></p><button id="getFile" type="button" class="compare">Download a copy without email</button></form></div></dialog></div></section>
+<div class="sky"><section><small>Our approach</small><h2>Identify. Create. Execute.</h2><div class="row"><article><h3>01 &nbsp; Identify</h3><p>We trace a process from start to finish with your team. Together we identify where delays, errors or unnecessary costs arise and agree how to measure improvement.</p></article><article><h3>02 &nbsp; Create</h3><p>We compare changes to your existing systems with the cost of building something new. Your team tests a prototype against real examples, including exceptions.</p></article><article><h3>03 &nbsp; Execute</h3><p>We review the results against the agreed measures. If the benefits justify the cost, we integrate the solution, train your team and agree who will support it.</p></article></div></section></div><section class="row" id="scan"><div><small>ICE Scan · Paid opportunity assessment</small><h2>Where should you invest first?</h2><p>In one working day, we review selected processes with your team and rank opportunities by potential benefit, cost and feasibility.</p><p>You receive a shortlist with indicative benefits, key assumptions and a recommended first step for each opportunity. You can act on the findings independently or ask us to deliver the work.</p><a href="#contact" class="btn">Discuss an ICE Scan</a></div><div><details open><summary>Review the current process</summary><p>We follow a recent example from the initial request to final approval, identifying delays, duplicate entries and manual workarounds.</p></details><details><summary>Assess costs and benefits</summary><p>We weigh time spent, errors and licence costs against the cost of change, including migration, training and ongoing support.</p></details><details><summary>Decide what to keep or replace</summary><p>Each recommendation comes with a reason, a constraint to check and a first step. Sometimes a change to an existing tool is enough.</p></details></div></section>
+<section id="direct" class="row"><div style="flex:3"><h2>Have a project in mind?</h2><p>If you already know what you need, we can start with a free 30-minute consultation. We’ll discuss your requirements, existing systems and the information needed to estimate costs and timescales.</p></div><a class="btn" href="mailto:hello@ice-ai.co.uk?subject=Design%20and%20costing%20call&body=I%20would%20like%20to%20discuss%20">Discuss my project ↗</a></section><div class="dark"><section id="services"><small>Services</small><h2>From consultancy to implementation</h2><div class="row"><article><h3>Digital transformation strategy</h3><p>We map your processes, systems and data, then prioritise investments by business value and delivery risk. You get a phased roadmap with costs, accountable owners and measures of success.</p></article><article><h3>Software cost optimisation</h3><p>We review licence costs and usage before renewal. If consolidating or replacing software offers better value, we plan the migration and test the change alongside your existing system.</p></article><article><h3>Process automation</h3><p>We connect systems so requests reach the right person, approvals are recorded and exceptions are flagged for review. AI can extract key details from emails, forms and invoices.</p></article><article><h3>Bespoke business applications</h3><p>We develop internal applications and customer portals around your processes. We test access permissions and usability with your team before launch.</p></article><article><h3>AI assistants</h3><p>We build assistants that search approved documents, cite their sources and refer unresolved questions to a colleague.</p></article><article><h3>Data and business intelligence</h3><p>We bring operational and financial data together in reports that help teams investigate performance, identify trends and track the impact of changes.</p></article></div></section></div>
+<section id="industries"><small>Industries</small><h2>AI in practice across industries</h2><div class="tiles" id="tiles"></div></section><div class="sky"><section id="delivery"><small>Delivery options</small><h2>Ownership and ongoing support</h2><div class="row"><article><h3>Project delivery and handover</h3><p>Pay an agreed project fee for design, development and deployment. Your team takes over with source code, documentation and training. You budget separately for hosting, third-party services and maintenance.</p></article><article><h3>Managed service</h3><p>We host the application and look after monitoring, backups and maintenance for a recurring fee. We agree build costs, support hours, updates and how to export your data before you commit.</p></article></div></section></div>
+<section id="contact"><small>Free 30-minute consultation</small><h2>Discuss your priorities</h2><p>Tell us about a process you want to improve or a project you’re planning. We’ll discuss the options, identify any constraints and recommend a next step. Include a few suitable times in your email.</p><div class="actions"><a class="btn" href="mailto:hello@ice-ai.co.uk?subject=Free%2030-minute%20call&body=The%20process%20I%20want%20to%20discuss%20is%20...%0A%0AI%20am%20available%20...">Request a consultation</a><a href="mailto:hello@ice-ai.co.uk">hello@ice-ai.co.uk</a></div></section></main><section id="sector" hidden></section><footer>© ICE AI <a href="https://ice-ai.co.uk/privacy.html">Privacy</a><a href="https://ice-ai.co.uk/terms.html">Terms</a></footer><script>
+const list=[[["Manufacturing","Bring shift logs, quality records and production data together so the next shift knows where to act.","M3 21V9l6 4V9l6 4 2-10h3l1 18ZM7 17h1m3 0h1m3 0h1"],["Shift handover","Line 2 stopped for 18 min at 10:15. Same fault again for 12 min at 14:00.","Match operator notes to the downtime log and group repeat events.","Line 2 lost 30 minutes across two stops. Ask the shift lead to confirm the cause.","Minutes spent preparing each handover"],["Quality trends","NCR 41 refers to edge damage. NCR 56 says crushed corner. Both came from pack station B.","Group similar descriptions and look for a shared process step.","Two possible packaging defects at B. Quality reviews the photos before linking the records.","Repeat defects per thousand units"],["Operator knowledge","New starter asks where to find the approved first-off inspection checklist.","Search released procedures and filter out superseded revisions.","Show the inspection checklist with its revision and source. Escalate missing instructions to QA.","Time to find the correct procedure"]],[["Digital creative","Give designers more time to design by catching gaps in briefs, conflicting feedback and missing assets.","M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM19 2v5m-2-3h5"],["Creative briefs","Launch on Friday. Need a paid social campaign and a homepage banner. Budget agreed.","Compare the client email with the studio brief template.","Audience, dimensions and copy owner are missing. Producer reviews three follow-up questions.","Clarification rounds before design starts"],["Feedback review","Client wants a bigger logo. Brand lead says keep the current size. Both want warmer colours.","Cluster comments by artwork version and identify contradictions.","Colour change agreed. Send the logo decision to the account lead before artwork begins.","Hours lost to conflicting revisions"],["Asset checks","Campaign folder contains a square JPG and a landscape MP4. Media plan also lists Stories.","Compare export metadata against the placement list.","Vertical video missing. Add one export task for the editor and hold delivery.","Rejected assets per campaign"]],[["Professional services","Move from scattered client correspondence to a clear file, an accountable owner and a reviewable next step.","M3 7h18v14H3zM8 7V3h8v4M3 12h18m-10 0v3h2v-3"],["Client onboarding","Signed engagement letter and company details received. Contact sheet still blank.","Match attachments to the onboarding checklist.","Draft a request for the missing contact sheet. Account manager checks before sending.","Days to complete onboarding"],["Meeting actions","Sam will send the forecast on Monday. No one volunteered to update the risk log.","Extract owners and due dates from agreed meeting notes.","Create a draft task for Sam and flag the unassigned risk log for the chair.","Actions without an owner"],["Scope control","Client requests weekly dashboards. Signed proposal specifies monthly reports.","Compare the new request with the agreed deliverables.","Highlight the frequency change for the project lead to discuss with the client.","Unbilled hours per project"]],[["Field services","Connect the office and the engineer so jobs arrive with the right information and finished work gets billed.","M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0"],["Job intake","Service requested at Unit 6 next Tuesday. Access only after lunch.","Extract the address and time window and compare with the site record.","Propose an afternoon slot. Dispatcher confirms site access before booking.","Rescheduled visits"],["Visit summaries","Engineer note says seal replaced, test passed, sign-off pending.","Turn shorthand into a structured service report.","Draft report ready for engineer review. Customer signature still required.","Admin minutes per visit"],["Tool consolidation","£200 a month for a job app. Staff only use its photo upload and sign-off screen.","Map actual usage against forms and storage already licensed.","Pilot one job in the existing suite. Check offline access, permissions and exports before cancelling.","Net annual cost after support and migration"]],[["Logistics","Connect shipment records, driver messages and customer updates so exceptions reach the right desk earlier.","M2 17V5h12v12H8m-5 0H2m12-9h4l4 5v4h-2m-4 0h-2M8 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0m12 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0"],["Proof of delivery","Receipt shows load 814 and 11 pallets. Dispatch record says 12.","Read the receipt and reconcile quantities with the manifest.","One pallet discrepancy. Hold the invoice for the transport desk to investigate.","Deliveries waiting for reconciliation"],["Late deliveries","ETA updated to 16:45. Customer receiving closes at 16:30.","Compare revised arrival times with booking windows.","Flag a 15-minute overrun and draft a rebooking request for dispatch.","Missed delivery slots"],["Freight charges","Carrier invoice includes two waiting charges for the same trailer and time.","Match charge lines against booking IDs and timestamps.","Possible duplicate identified. Finance checks the supporting records before payment.","Duplicate charges confirmed"]],[["Retail & ecommerce","Use product data, support tickets and returns to find preventable customer problems.","M3 9l2-6h14l2 6v3H3ZM5 12v9h14v-9m-9 9v-6h4v6M9 3 8 9m7-6 1 6"],["Returns analysis","Seven returns mention tight sleeves. Five say the cuff is too narrow.","Group free-text reasons by product, size and fit issue.","Review 12 sleeve-related returns against units sold before changing the size guide.","Fit-related return rate"],["Product listings","Supplier file lists 0.8 kg. Storefront shows 8 kg.","Normalise units and compare product fields across channels.","Tenfold discrepancy. Merchandiser verifies the source before publishing.","Listing corrections after launch"],["Customer enquiries","Customer asks for tracking. Order has a label but no carrier collection scan.","Retrieve the latest fulfilment event and check for missing scans.","Draft an honest status update and ask the warehouse to confirm collection.","Repeat contacts per order"]]]
+const $=id=>document.getElementById(id), icon=d=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>',slug=s=>s.toLowerCase().replace(/ & /g,'-').replaceAll(' ','-')
+const groups=[["Production",["Shift handover","Capture stops once on a tablet and total minutes by line","Replace a separate shift diary with a handover screen fed by MES events","Draft a shift brief linking repeat stops to previous interventions"],["Run planning","Build a shared queue with due dates and changeover times","Add a campaign planner to ERP orders and compare it with the scheduling licence","Predict run duration from grade history and suggest a lower-waste sequence"],["Material yield","Scan input rolls and weigh scrap against each batch","Combine weighbridge and production records in a yield ledger","Flag batches with unusual losses after adjusting for product mix"]],["Quality",["Defect trends","Photograph defects against batch IDs at inspection","Consolidate NCR exports into a searchable defect register","Cluster similar defect narratives and surface common stations"],["Final inspection","Record pass criteria and measurements on a digital checklist","Link gauge readings directly to the release record","Test vision checks on labelled images and route uncertain defects to inspectors"],["Corrective actions","Assign an owner and due date when a fault is logged","Replace a standalone action tracker with cases linked to NCRs","Retrieve comparable investigations and suggest checks for the quality lead"]],["Maintenance",["Breakdowns","Scan an asset code to report a fault and start a downtime clock","Feed machine stops into the maintenance queue without duplicate tickets","Rank likely repeat faults from sensor trends and repair history"],["Planned servicing","Trigger inspection reminders from recorded run hours","Connect meter readings to service orders in the existing CMMS","Forecast service windows using wear patterns and planned line availability"],["Operator knowledge","Digitise approved checklists with revision dates","Create one search screen for manuals across supplier portals","Answer operator questions with citations to current approved procedures"]],["Supply chain",["Replenishment","Calculate reorder alerts from stock counts and minimum levels","Add a shortage view to ERP stock instead of licensing another inventory tool","Forecast stockout risk using consumption and supplier variability"],["Supplier delivery","Record promised and actual receipt dates on one order log","Match delivery scans to open purchase orders","Predict late arrivals and highlight exposed production runs"],["Goods receipt","Scan incoming labels against a purchase list","Write accepted quantities into ERP from the warehouse scanner","Extract lot codes from inconsistent labels for receiver verification"]],["Commercial",["Order entry","Turn a customer order form into a ready-to-check sales order","Bridge the customer portal and ERP order queue","Read emailed purchase orders and flag terms that differ from contract"],["Margin review","Calculate contribution from material usage and labour records","Join invoice and job costs in a single margin view","Explain unexpected margin changes by isolating price, mix and yield effects"],["Demand planning","Gather customer forecasts in one versioned schedule","Combine CRM pipeline and confirmed orders without duplicate demand","Estimate demand ranges by SKU and flag likely capacity gaps"]],["Finance",["Invoice checks","Match invoice numbers to receipt and order records","Use ERP matching rules before renewing an invoice add-on","Identify unusual charge patterns for accounts payable review"],["Month end","Give each close task a deadline and evidence link","Combine ledger extracts into a controlled close workbook","Draft variance commentary with links to underlying postings"],["Capital requests","Route digital proposals by amount and budget status","Replace a separate approvals app with an auditable investment register","Compare assumptions with completed projects and flag unsupported benefits"]],["Ideation",["Creative briefs","Collect audience, formats and deadlines in a shared brief","Push approved briefs into project templates without rekeying","Read client emails and draft questions for missing requirements"],["Concept research","Tag references by sector, audience and permitted use","Connect archive search to the studio asset library","Surface relevant past concepts and explain how they fit the brief"],["Pitch planning","Assemble pitch tasks from a reusable milestone list","Combine studio capacity and CRM pitch dates in one board","Estimate pitch effort from comparable briefs and identify likely bottlenecks"]],["Content production",["Copy variants","Generate channel worksheets with character limits","Sync approved copy from one editor to channel templates","Draft channel variants from approved claims for editorial review"],["Video cutdowns","Log timecodes and requested durations on a shared shot list","Send selected ranges from the review portal to the editing queue","Suggest highlight clips from transcripts with source timecodes"],["Export checks","Check file names and dimensions against delivery specs","Validate renders against the media plan inside the export workflow","Detect clipped captions and misplaced logos before sign-off"]],["Asset library",["Asset tagging","Require campaign and usage tags on upload","Index existing storage with a lightweight asset browser","Suggest searchable tags from image content and campaign context"],["Usage rights","Record licence expiry dates and remind account owners","Link licensing records to assets across storage locations","Extract territory restrictions from agreements for producer review"],["Version control","Mark one approved master and archive older versions","Synchronise review approvals with the delivery folder","Spot near-duplicate artwork and highlight differences from the approved master"]],["Client work",["Feedback review","Collect comments against one proof with a deadline","Bring review threads into the studio task board","Group conflicting requests by scene and ask the producer to resolve them"],["Scope changes","Record extra deliverables and collect approval before work starts","Compare signed scopes with tasks in the project system","Flag feedback that appears to introduce unpaid deliverables"],["Client updates","Turn milestone completions into a weekly progress digest","Give clients a filtered view of the existing project board","Draft client updates from decisions and outstanding dependencies"]],["Campaigns",["Channel results","Consolidate spend and conversions by campaign ID","Replace recurring dashboard exports with direct channel feeds","Explain performance shifts by separating audience and creative changes"],["Creative fatigue","Track frequency and engagement by asset each week","Connect asset IDs to placement performance in one view","Forecast when engagement may decline and suggest a refresh test"],["Experiment review","Record hypotheses, variants and outcomes in a test log","Join experiment results with analytics events using test IDs","Summarise consistent findings across tests and flag weak evidence"]],["Studio operations",["Staffing","Map booked hours against the weekly studio calendar","Consolidate time tracking and project allocations into a capacity view","Predict overloaded roles from changes in the production schedule"],["Job profitability","Compare logged hours with fee allowances by project","Join timesheets and billing records without a second reporting licence","Flag jobs likely to exceed their fee and identify the workstream responsible"],["Freelancer costs","Record agreed rates and approved days in a booking sheet","Match contractor bookings to invoices in accounting software","Find unexpected rate changes across similar assignments"]],["Business development",["Lead intake","Capture enquiries in a shared pipeline with an owner","Connect web forms to CRM and remove duplicate contact entry","Summarise enquiry needs and suggest the most relevant practice team"],["Proposals","Assemble standard service descriptions and fee tables","Build proposals from CRM fields and an approved clause library","Draft a scope from discovery notes and flag unspecified deliverables"],["Follow-ups","Set reminders when proposals reach their review date","Use pipeline triggers in place of a separate reminder service","Draft a follow-up reflecting unresolved questions from the last meeting"]],["Onboarding",["Client documents","Show clients a checklist of outstanding documents","Sync portal uploads with the matter record","Classify attachments and identify missing pages for staff review"],["Engagement setup","Create a project folder and owner list on acceptance","Connect signed engagement letters to billing setup","Extract billing milestones and compare them with the signed schedule"],["Kick-off","Collect contacts and responsibilities before the first meeting","Populate project tasks from the onboarding record","Turn the kick-off transcript into proposed responsibilities and dates"]],["Documents",["File routing","Assign incoming files a client ID and document type","Route email attachments into the correct case workspace","Detect ambiguous client matches and queue them for confirmation"],["Document review","Track revisions and reviewer decisions in one register","Consolidate redlines from the existing document platform","Summarise changes to obligations with exact clause references"],["Retention","Record review dates and responsible partners for each file","Apply existing retention labels across connected repositories","Suggest document categories for records staff to verify"]],["Knowledge",["Precedents","Catalogue approved examples by matter type","Build a permissions-aware search across practice folders","Retrieve similar approved examples with citations and dates"],["Policy updates","Register each policy change and notify affected teams","Connect policy revisions to training records","Compare old and new guidance and flag checklists needing review"],["Expertise search","Maintain a directory of projects and specialist skills","Join staffing records with project experience","Suggest internal experts from relevant completed work and explain the match"]],["Delivery",["Meeting actions","Capture decisions with an owner and due date","Sync actions between calendars and the case system","Extract commitments from meeting notes and flag missing owners"],["Deadline risk","Count down to milestones in a shared delivery calendar","Combine workloads and due dates across case systems","Predict slippage from unresolved dependencies and recent delays"],["Scope control","Log additional work against the original agreement","Link delivery tasks to contracted work packages","Compare client requests with agreed scope and draft a change note"]],["Billing",["Time capture","Record billable time against a matter code daily","Connect calendars to draft timesheets for confirmation","Suggest time descriptions from authorised activity logs"],["Fee review","Alert partners as logged fees approach the cap","Join fee agreements to work in progress balances","Estimate likely fees at completion using comparable assignments"],["Collections","Create a due-date queue with named account owners","Sync payment status before issuing reminders","Identify disputed balances from correspondence and draft the next action"]],["Enquiries",["Job intake","Capture site details and access windows on a request form","Send website enquiries straight to the dispatch queue","Extract visit constraints from free-text emails and flag missing details"],["Fault triage","Record symptoms and asset references before dispatch","Connect customer tickets to the equipment register","Suggest a fault category from previous service cases for dispatcher review"],["Service coverage","Check postcodes against a digital coverage list","Show active service contracts inside the booking tool","Extract contract exclusions and flag ambiguous callouts for review"]],["Scheduling",["Visit slots","Offer appointments from a shared availability calendar","Link dispatch slots to engineer calendars","Predict visit lengths and propose realistic appointment windows"],["Route planning","Group jobs by postcode and appointment window","Combine fleet locations and job assignments on one map","Replan remaining visits when delays threaten booked slots"],["Cancellations","Maintain a standby list by service area","Trigger vacancy alerts from cancelled appointments","Suggest nearby waiting jobs that fit the newly available time"]],["Workforce",["Skills matching","Maintain a register of current training and expiry dates","Connect verified competencies to dispatch eligibility rules","Flag upcoming skills gaps against forecast work by region"],["Shift cover","Collect availability in a live rota","Feed approved leave into the scheduling system","Forecast understaffed periods from seasonal callout history"],["Engineer brief","Bundle site notes and contacts into one visit sheet","Display service history inside the mobile job record","Summarise unresolved issues from past visits with links to reports"]],["Job execution",["Visit summaries","Capture work completed and sign-off on a mobile form","Write signed visit reports back to the CRM","Turn dictated notes into a draft report and highlight missing checks"],["Tool consolidation","Collect photos and signatures in one job folder","Pilot a replacement for a £200 monthly job app using existing forms and storage","Check submitted evidence against job requirements and flag missing photos"],["Return visits","Log outstanding work with an owner before leaving site","Create linked follow-up tasks from unfinished jobs","Identify patterns behind repeat visits and suggest intake questions"]],["Parts",["Van stock","Scan parts used against each vehicle","Update warehouse balances directly from mobile stock scans","Forecast van stock needs by territory and upcoming assignments"],["Parts ordering","Create a pick list from booked job requirements","Check supplier availability from the job scheduling screen","Suggest likely parts from the asset model and fault history"],["Returns","Record serial numbers and return reasons at collection","Link returned parts to supplier credit records","Group repeated failures by component batch for warranty review"]],["Invoicing",["Completed jobs","Create a billing checklist when a visit is signed off","Send approved job lines directly to accounting","Spot completed visits with missing chargeable items"],["Travel charges","Calculate mileage from logged journeys and agreed rates","Match fleet journeys to billable work orders","Flag mileage outliers against comparable visits for review"],["Payment queries","Link each disputed invoice to its job sheet","Show billing staff the signed service record inside accounts","Draft a response citing the approved work and supporting evidence"]],["Transport planning",["Load building","Calculate available weight and pallet spaces per load","Connect warehouse dimensions to the transport planner","Suggest compatible consignments within verified loading limits"],["Delivery windows","Collect site opening times on each booking","Bring customer calendars into dispatch planning","Predict missed slots from live arrival estimates and suggest rebooking"],["Carrier selection","Compare rate cards for each lane","Combine contracted tariffs and service records in one view","Estimate likely delay costs from lane-specific carrier performance"]],["Fleet",["Vehicle checks","Log inspection results and route failures to the fleet lead","Attach inspection forms to vehicle records in the fleet system","Summarise recurring defects for the maintenance team"],["Fuel use","Track litres and distance per vehicle","Match fuel cards to odometer feeds","Detect abnormal consumption after accounting for payload and route"],["Fleet capacity","Track booked vehicles and unavailable days on one calendar","Connect workshop bookings to vehicle availability","Forecast capacity shortfalls by depot and vehicle class"]],["Warehouse",["Inbound bays","Allocate arrival times in a shared dock diary","Sync supplier booking slots to warehouse receipts","Predict unloading durations and suggest less congested slots"],["Pick accuracy","Scan SKU and bin before closing a pick","Pass scanner exceptions directly to the WMS","Identify combinations of products and locations associated with mispicks"],["Stock counts","Record cycle counts by bin and compare with expected stock","Consolidate inventory adjustments in the warehouse system","Prioritise bins with a high likelihood of discrepancies"]],["Documentation",["Proof of delivery","Capture a signed receipt against each load ID","Attach driver uploads directly to the transport record","Read pallet quantities and flag differences from the manifest"],["Consignment notes","Generate notes from shipment details entered once","Reuse order fields across carrier document templates","Compare addresses and references across documents before dispatch"],["Damage claims","Collect dated photographs and incident details per shipment","Link claims evidence with shipment and insurance records","Build a draft event timeline from scans, notes and photographs"]],["Customer updates",["Late deliveries","Alert the desk when a delivery window expires","Feed ETA changes into the customer portal","Draft proactive updates for shipments likely to miss their slots"],["Tracking queries","Share a tracking page linked to the consignment reference","Combine carrier status feeds behind a single customer view","Summarise the latest verified scan and flag inconsistent updates"],["Service reviews","Record successful drops against agreed delivery windows","Build account scorecards from transport events","Explain missed service targets by lane, depot and cause"]],["Cost control",["Freight charges","Check billed waiting hours against a signed time log","Reconcile carrier invoices to shipment rate cards","Identify likely duplicate charges across differently worded invoices"],["Empty mileage","Record unloaded legs by route","Join telematics journeys with load assignments","Suggest backhaul matches based on timing and vehicle constraints"],["Lane margin","Calculate revenue less direct costs per trip","Combine payroll, toll and fuel data by route","Predict which lanes are likely to lose margin next month"]],["Merchandising",["Product listings","Collect product dimensions and images in a standard template","Sync catalogue fields to storefronts from one product record","Compare supplier sheets with live listings and flag conflicting units"],["Range reviews","Track sell-through by category and launch date","Combine store and online sales in one range dashboard","Find products competing for the same demand within a category"],["Pricing","Check proposed prices against a margin floor","Publish approved price lists across channels from one source","Model demand at alternative prices for buyer review"]],["Marketing",["Campaign copy","Build channel briefs from approved offers","Sync product facts to email and advert templates","Draft variants grounded in the current product catalogue"],["Promotions","Track promotion dates and exclusions on a shared calendar","Connect discount rules to stock availability","Estimate incremental sales after accounting for normal seasonality"],["Attribution","Apply consistent tracking codes to campaign links","Reconcile advertising spend with order data in one report","Flag spend changes that fail to produce comparable order growth"]],["Inventory",["Stock levels","Set reorder alerts from counted units and lead times","Synchronise available units across sales channels","Forecast shortages by size and colour ahead of peak periods"],["Slow movers","Group unsold items by weeks in stock","Show ageing inventory beside open purchasing commitments","Estimate clearance risk and suggest items for a markdown trial"],["Supplier orders","Generate replenishment lists from agreed minimums","Pass approved purchase orders to the supplier portal","Adjust suggested order quantities for supplier delay patterns"]],["Customer support",["Order enquiries","Provide a status lookup using the order reference","Display fulfilment events in the support desk","Draft replies that distinguish label creation from confirmed collection"],["Product advice","Publish a searchable table of verified specifications","Expose catalogue comparisons in the chat workspace","Suggest compatible products with references to published specifications"],["Complaint themes","Tag complaints by product and reason","Combine marketplace and email cases in one queue","Identify emerging issues from clusters of similar customer messages"]],["Fulfilment",["Order routing","Assign orders by stock location and destination","Connect marketplace orders to a single dispatch queue","Recommend fulfilment locations using delivery risk and total cost"],["Packing checks","Scan each item before sealing the parcel","Write packing confirmation back to the order record","Flag unusual parcel weights against expected contents"],["Dispatch cutoffs","Prioritise orders by carrier collection time","Link pick progress to carrier booking deadlines","Forecast orders at risk of missing dispatch and propose a revised queue"]],["Returns",["Returns analysis","Capture return reasons against the original SKU","Join returns records to product variants and sales volumes","Cluster fit comments and flag unusually high sleeve-related returns"],["Refund checks","Track goods received and refund approval in one log","Link warehouse receipts to payment platform refund status","Highlight contradictory evidence for staff review before refunding"],["Resale","Record item condition and assign a storage location","Return inspected items to available stock across channels","Suggest condition grades from photographs for staff confirmation"]]]
+const sizes=['Small','Medium','Large','Enterprise'],ranges=['10–25','25–100','100–250','250+'],levels=['Manual','Separate tools','Connected'],names=list.map(x=>x[0][0]),memory={},saved=new Map()
+let industry=-1,size=-1,fn=0,host='',model=-1
+function options(id,items,sel,act){
+$(id).replaceChildren(...items.map((label,k)=>{let el=document.createElement('button');el.type='button';el.innerHTML=label;el.setAttribute('aria-pressed',sel===k);el.onclick=()=>{act(k);$(id).children[k]?.focus({preventScroll:true})};return el}))
+}
+function setup(){
+options('chooser',names.map((n,i)=>icon(list[i][0][2])+n),industry,k=>{industry=k;$('warn').textContent='';setup()})
+options('sizes',sizes.map((s,k)=>'<b>'+s+'</b>'+ranges[k]),size,k=>{size=k;$('warn').textContent='';setup()})
+}
+function suggest(){
+host=''
+let s=$('url').value.trim()
+if(!s)return true
+try{let u=new URL(s.includes('://')?s:'https://'+s);if(!/^https?:$/.test(u.protocol)||!u.hostname.includes('.')||u.username||u.password)throw 0;host=u.hostname.replace(/^www\./,'')}catch{$('hint').textContent='Enter a domain such as example.co.uk, or clear the field.';return false}
+let k=[/manufact|factory|plastics|machining|precision|foam|fabricat/,/studio|creative|media|design|agency|films/,/account|consult|legal|solicitor|advisory/,/plumb|repair|electric|heating|install|maintenance/,/logistic|freight|haulage|courier|transport/,/shop|store|retail|boutique/].findIndex(re=>re.test(host))
+if(industry<0)industry=k
+$('hint').textContent=k<0?'We can’t infer an industry from this domain. Choose below.':'Domain suggestion: '+names[k]+'. Confirm or change your choice below.'
+setup();return true}
+$('domain').onsubmit=e=>{e.preventDefault();industry=-1;suggest()}
+$('url').oninput=()=>{host='';$('hint').textContent='Suggestion uses the domain name only. No website content is read.'}
+$('explore').onclick=()=>{if(!suggest())return;if(industry<0||size<0){$('warn').textContent='Choose an industry and employee range to see your map.';return}if(model!==industry){fn=0;highlight=-1};model=industry;show()}
+$('edit').onclick=()=>{$('setup').hidden=false;$('mapView').hidden=true;setup();$('finder').scrollIntoView()}
+function animate(el){el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter')}
+function show(){
+$('setup').hidden=true;$('mapView').hidden=false
+$('maptitle').textContent=names[industry]+' · '+sizes[size]
+let pos=[[26,16],[74,16],[83,50],[74,84],[26,84],[17,50]]
+$('network').innerHTML='<svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">'+pos.map(([x,y],k)=>'<path d="M50 50 Q'+x+' 50 '+x+' '+y+'"/>').join('')+'</svg><div id="hub"></div>'
+$('hub').textContent=host||names[industry]
+let tag=document.createElement('small');tag.textContent=ranges[size]+' people';$('hub').append(tag)
+pos.forEach(([x,y],k)=>{let el=document.createElement('button');el.style.left=x+'%';el.style.top=y+'%';el.textContent=groups[industry*6+k][0];el.onclick=()=>{fn=k;panel();if(innerWidth<=950)$('panel').scrollIntoView({block:'nearest'})};$('network').append(el)})
+panel();animate($('workspace'));$('finder').scrollIntoView()
+}
+const descriptions=['Teams enter and check records by hand','Teams transfer data between systems','Systems share data automatically']
+const outcomes=['Remove repetitive steps','Connect or replace tools','Use AI to spot patterns']
+const scopes=[
+['Time five jobs before and after a simple trial.','Check unused features first. Include support in the cost of any replacement.','Try ten past cases with one reviewer before paying for integration.'],
+['Pilot one team for two weeks. Measure rework and minutes saved per job.','Test a shared workflow alongside your subscription. Include migration and training.','Replay a month of cases. Ask two people to score errors and time saved.'],
+['Compare exception rates across two teams before rolling out.','Pilot in one department and test permissions, exports and support costs.','Compare results across teams and log the decisions people override.'],
+['Trial one location against a comparable site with shared definitions.','Assess duplicate licences across sites. Test identity, audit history and data portability.','Validate across locations, monitor accuracy over time and assign an owner.']]
+const local=location.origin==='http://127.0.0.1:8135'
+function openDrawer(title){$('drawerTitle').textContent=title;if(!$('drawer').open)$('drawer').showModal();$('drawer').scrollTop=0}
+$('close').onclick=()=>$('drawer').close()
+function choice(id,j,t){let [name,...rows]=groups[id];return [names[industry],sizes[size],name,rows[j][0],levels[t],rows[j][t+1]]}
+function toggle(id,j,t){
+let key=[id,j,t,size].join('-')
+if(saved.has(key))saved.delete(key);else saved.set(key,choice(id,j,t))
+panel();summary()
+}
+function compare(id,j){
+$('reportView').hidden=true;$('pathView').hidden=false
+let [title,...ideas]=groups[id][j+1]
+$('pathView').innerHTML='<p>Compare the options for each stage of digital maturity.</p><div>'+ideas.map((idea,t)=>'<div class="step"><small>0'+(t+1)+' · '+levels[t]+'</small><h4 style="margin:4px 0">'+outcomes[t]+'</h4><p>'+idea+'.</p><button type="button">'+(saved.has([id,j,t,size].join('-'))?'✓ Remove from shortlist':'+ Add to shortlist')+'</button></div>').join('')+'</div><button class="solid" id="seeList">Review shortlist ('+saved.size+')</button>'
+$('pathView').querySelectorAll('.step button').forEach((b,t)=>b.onclick=()=>{toggle(id,j,t);b.textContent=saved.has([id,j,t,size].join('-'))?'✓ Remove from shortlist':'+ Add to shortlist';$('seeList').textContent='Review shortlist ('+saved.size+')'})
+$('seeList').onclick=review;openDrawer(title)
+}
+function panel(){
+let id=industry*6+fn,[name,...rows]=groups[id],tier=memory[id]??0
+$('workspace').style.setProperty('--accent',['#b96014','#204f9d','#00775e'][tier])
+$('network').querySelectorAll('button').forEach((b,k)=>{
+b.setAttribute('aria-pressed',fn===k);b.dataset.num='0'+(k+1)
+let count=[...saved.keys()].filter(key=>key.startsWith((industry*6+k)+'-')&&key.endsWith('-'+size)).length
+if(count)b.dataset.count=count+' ✓';else delete b.dataset.count
+})
+$('network').querySelectorAll('path').forEach((b,k)=>b.classList.toggle('live',fn===k))
+$('functionName').textContent=name
+options('tiers',levels.map((v,k)=>'<i aria-hidden="true"><em></em><em></em><em></em></i><b>'+v+'</b>'+descriptions[k]),tier,k=>{memory[id]=k;panel()})
+$('direction').textContent=outcomes[tier]
+$('ideas').replaceChildren(...rows.map(([title,...tips],j)=>{
+let on=saved.has([id,j,tier,size].join('-')),el=document.createElement('div');el.className='idea'+(highlight===id*3+j?' priority':'')
+el.innerHTML='<div><b>'+title+'</b><p>'+tips[tier]+'.</p><button class="compare">Compare all stages ↗</button></div><button></button>'
+el.querySelector('.compare').onclick=()=>compare(id,j)
+let btn=el.lastChild
+btn.setAttribute('aria-pressed',on);btn.textContent=on?'✓ Saved':'+ Add';btn.title=(on?'Remove from shortlist: ':'Shortlist: ')+title;btn.setAttribute('aria-label',btn.title)
+btn.onclick=()=>{toggle(id,j,tier);$('ideas').children[j].lastChild.focus({preventScroll:true})}
+return el}))
+animate($('ideas'))
+}
+function summary(){
+$('bookmarks').textContent='Shortlist ('+saved.size+')'
+$('invite').textContent=saved.size?'Request your free opportunities report ('+saved.size+') →':'Add an idea with + to build your free report'
+$('invite').disabled=!saved.size
+$('requestForm').hidden=!saved.size
+$('saved').innerHTML=saved.size?'':'<p>Use + beside an idea to keep it here during this visit.</p>'
+for(let [key,row] of saved){let el=document.createElement('div');el.className='idea';el.innerHTML='<div><small>'+row.slice(0,3).join(' · ')+'</small><h3>'+row[3]+'</h3><p>'+row[4]+' — '+row[5]+'.</p></div><button aria-label="Remove '+row[3]+'">−</button>';el.lastChild.onclick=()=>{saved.delete(key);summary();panel();$('response').textContent=''};$('saved').append(el)}
+}
+function review(){
+$('reportView').hidden=false;$('pathView').hidden=true;summary();$('response').textContent=''
+$('disclosure').textContent=local?'Local preview. Your email and selected ideas are saved on this computer only. Download the report here. No email is sent.':'Your email app will open a draft to hello@ice-ai.co.uk with your address and selected ideas. Send it to request your report.'
+$('request').textContent=local?'Save request & download free report':'Open report request in email ↗'
+openDrawer('Your free opportunities report')
+}
+$('bookmarks').onclick=review;$('invite').onclick=review
+function report(){
+return 'ICE AI  |  High-level opportunities report\n\n'+Array.from(saved.values(),(r,i)=>[i+1+'. '+r[3],r.slice(0,3).join(' · '),'Current stage: '+r[4],'Opportunity: '+r[5]+'.','First test: '+scopes[sizes.indexOf(r[1])][levels.indexOf(r[4])]].join('\n')).join('\n\n')+'\n\nCompare time, errors and ongoing cost against your current process before committing.\nhello@ice-ai.co.uk'
+}
+function download(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([report()],{type:'text/plain;charset=utf-8'}));a.download='ICE-opportunities.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('getFile').onclick=download
+$('requestForm').onsubmit=async e=>{
+e.preventDefault()
+if(!saved.size)return
+let email=$('email').value.trim(),items=Array.from(saved.values()),msg=$('response')
+if(!local){
+let draft='Please send my free high-level opportunities report to '+email+'.\n\n'+items.map(r=>r.slice(0,5).join(' / ')).join('\n')
+if(encodeURIComponent(draft).length>1600){download();draft='Please send my free high-level opportunities report to '+email+'. I have attached my shortlist.';msg.textContent='Attach the downloaded shortlist to your draft before sending.'}
+else msg.textContent='Send the draft in your email app to finish. If it doesn’t open, email your downloaded shortlist to hello@ice-ai.co.uk.'
+location.href='mailto:hello@ice-ai.co.uk?subject=Free%20opportunities%20report&body='+encodeURIComponent(draft);return
+}
+$('request').disabled=true
+try{
+let res=await fetch('/requests',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,items})})
+if(!res.ok||!(await res.json()).saved)throw Error()
+download();msg.textContent='Saved locally. Your report download has started. No email was sent.';$('email').value=''
+}catch{msg.textContent='Your request could not be saved. Download a copy below or email hello@ice-ai.co.uk.'}
+finally{$('request').disabled=false}
+}
+summary()
 
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="wordmark" href="#top" data-brand>ICE AI</a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="sr-only">Open menu</span>
-        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M3 7h18M3 12h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.5" />
-        </svg>
-      </button>
-
-      <nav id="primary-nav" class="primary-nav">
-        <a href="#ice-method">How it works</a>
-        <a href="#sectors">Who we help</a>
-        <a href="#engagements">Engagements</a>
-      </nav>
-
-      <a class="header-cta" href="#contact" data-booking-link>
-        Book a free call
-        <svg class="icon-arrow" viewBox="0 0 20 20" aria-hidden="true">
-          <path d="M3 10h13M11 5l5 5-5 5" />
-        </svg>
-      </a>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="top">
-        <div class="hero-main">
-          <div class="hero-copy reveal">
-            <h1>Make AI<br />pay its way.</h1>
-            <p class="hero-intro">
-              We help UK manufacturers find worthwhile AI opportunities, build the business case and put the right solutions to work.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-signal" href="#contact" data-booking-link>
-                Book a free assessment call
-                <svg class="icon-arrow" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M3 10h13M11 5l5 5-5 5" />
-                </svg>
-              </a>
-              <a class="button button-outline" href="#ice-method">
-                See the ICE method
-                <svg class="icon-arrow" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M3 10h13M11 5l5 5-5 5" />
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <figure class="hero-media reveal">
-            <img
-              src="assets/ice-ai-manufacturing-process-v2.png"
-              alt="An automated precision-manufacturing cell producing and monitoring machined components"
-              width="1536"
-              height="1024"
-              fetchpriority="high"
-            />
-            <figcaption>Manufacturing focus. Practical delivery across the UK.</figcaption>
-          </figure>
-        </div>
-
-        <div class="ice-rail reveal" id="ice-method" aria-label="The ICE method">
-          <article>
-            <div class="ice-letter"><span>I</span><i></i></div>
-            <h2>Identify</h2>
-            <p>The valuable opportunities</p>
-          </article>
-          <article>
-            <div class="ice-letter"><span>C</span><i></i></div>
-            <h2>Create</h2>
-            <p>The solution and business case</p>
-          </article>
-          <article>
-            <div class="ice-letter"><span>E</span><i></i></div>
-            <h2>Execute</h2>
-            <p>The implementation</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section manufacturing" id="manufacturing">
-        <div class="section-marker reveal"><span>01 / Manufacturing focus</span><i></i></div>
-        <div class="manufacturing-intro">
-          <div class="manufacturing-copy reveal">
-            <h2>Start with the problem. Choose the right approach.</h2>
-            <p class="section-intro">
-              Downtime, quality issues and slow handovers have different causes. We look at the workflow, data and people involved before recommending a solution.
-            </p>
-          </div>
-
-          <figure class="section-media reveal">
-            <img
-              src="assets/ice-ai-process-engineering-v2.png"
-              alt="A precision component, metrology equipment and process data at an engineering inspection station"
-              width="1536"
-              height="1024"
-              loading="lazy"
-            />
-          </figure>
-        </div>
-
-        <div class="decision-map reveal" role="group" aria-label="Examples of manufacturing problems, possible AI solution patterns and operational value">
-          <svg class="decision-connections" aria-hidden="true" focusable="false">
-            <g class="connection-set connection-set-muted"></g>
-            <g class="connection-set connection-set-signal"></g>
-          </svg>
-
-          <article class="decision-rail decision-problems">
-            <h3>Operational problems</h3>
-            <ul>
-              <li><i></i><span>Unplanned downtime</span></li>
-              <li><i></i><span>Quality escapes &amp; rework</span></li>
-              <li><i></i><span>Manual admin &amp; handovers</span></li>
-              <li><i></i><span>Knowledge trapped in people</span></li>
-              <li><i></i><span>Planning under uncertainty</span></li>
-            </ul>
-          </article>
-
-          <article class="decision-rail decision-solutions">
-            <h3>Possible solution patterns</h3>
-            <ul>
-              <li><i></i><span>Live monitoring &amp; forecasting</span></li>
-              <li><i></i><span>Computer vision</span></li>
-              <li><i></i><span>Agents &amp; workflow automation</span></li>
-              <li><i></i><span>LLM assistants</span></li>
-              <li><i></i><span>Trusted knowledge systems</span></li>
-            </ul>
-          </article>
-
-          <article class="decision-rail decision-value">
-            <h3>Operational value</h3>
-            <ul>
-              <li><i></i><span>More uptime</span></li>
-              <li><i></i><span>More consistent quality</span></li>
-              <li><i></i><span>Shorter lead times</span></li>
-              <li><i></i><span>Faster decisions</span></li>
-              <li><i></i><span>More resilient operations</span></li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="route-band reveal">
-          <div class="route-intro">
-            <h3>From problem to working solution.</h3>
-            <p>We assess the process, test the strongest option and make it work with your systems and people.</p>
-            <a class="text-link text-link-light" href="manufacturing.html">
-              Explore AI in manufacturing
-              <svg viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M3 10h13M11 5l5 5-5 5" />
-              </svg>
-            </a>
-          </div>
-
-          <ol class="route-steps">
-            <li>
-              <span>01</span>
-              <strong>Identify</strong>
-              <p>Find the constraint worth solving.</p>
-            </li>
-            <li>
-              <span>02</span>
-              <strong>Create</strong>
-              <p>Design the solution and case for it.</p>
-            </li>
-            <li>
-              <span>03</span>
-              <strong>Execute</strong>
-              <p>Test, implement and hand over.</p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="section sectors" id="sectors">
-        <div class="section-marker reveal"><span>02 / Who we help</span><i></i></div>
-        <div class="sectors-heading reveal">
-          <h2>Practical AI for the work you do.</h2>
-          <p class="section-intro">Our deepest experience is in manufacturing. We apply the same careful approach to service businesses and professional teams.</p>
-        </div>
-        <div class="sector-links reveal">
-          <a href="manufacturing.html">
-            <span class="sector-link-number">01</span>
-            <strong>Manufacturing</strong>
-            <span>Production, quality, quoting and operational knowledge</span>
-            <span class="sector-link-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a href="service-businesses.html">
-            <span class="sector-link-number">02</span>
-            <strong>Service businesses</strong>
-            <span>Enquiries, scheduling, field work and customer follow-up</span>
-            <span class="sector-link-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a href="professional-services.html">
-            <span class="sector-link-number">03</span>
-            <strong>Professional services</strong>
-            <span>Client intake, research, drafting and knowledge access</span>
-            <span class="sector-link-arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
-
-      <section class="section engagements" id="engagements">
-        <div class="section-marker reveal"><span>03 / Engagements</span><i></i></div>
-        <div class="section-heading-grid reveal">
-          <h2 class="engagements-title">Start with a decision.<br />Earn the next stage.</h2>
-          <p class="section-intro">
-            Each stage gives you evidence for a clear decision. We agree the work, cost and success criteria before starting.
-          </p>
-        </div>
-
-        <div class="engagement-list reveal">
-          <article class="engagement-row">
-            <div class="engagement-number">01</div>
-            <div>
-              <p class="engagement-label">Free · 30 minutes</p>
-              <h3>Free assessment call</h3>
-            </div>
-            <p>Bring one business challenge. We will explore whether AI could help and agree a sensible next step.</p>
-            <a class="row-link" href="#contact" data-booking-link>Book the call <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="engagement-row engagement-featured">
-            <div class="engagement-number">02</div>
-            <div>
-              <p class="engagement-label">Paid assessment · One working day</p>
-              <h3>High-level opportunity assessment</h3>
-            </div>
-            <p>Review a small number of workflows. Leave with a shortlist of opportunities, likely value, practical constraints and a clear recommendation.</p>
-            <span class="stage-tag">Recommended start</span>
-          </article>
-
-          <article class="engagement-row">
-            <div class="engagement-number">03</div>
-            <div>
-              <p class="engagement-label">Detailed design stage</p>
-              <h3>Solution design audit &amp; workshop</h3>
-            </div>
-            <p>Agree the target workflow, data, controls, solution design, business case and plan for a proof of concept.</p>
-            <span class="stage-tag">Design sign-off</span>
-          </article>
-
-          <article class="engagement-row">
-            <div class="engagement-number">04</div>
-            <div>
-              <p class="engagement-label">Staged delivery</p>
-              <h3>Proof, implementation &amp; scale</h3>
-            </div>
-            <p>Test the approach with real users, then integrate, train and hand over. Payments follow agreed milestones and acceptance criteria.</p>
-            <span class="stage-tag">Accept · revise · stop</span>
-          </article>
-        </div>
-
-        <div class="value-note reveal">
-          <p>At every stage you get something useful: a decision, a design, evidence from a pilot or a working solution your team can run.</p>
-          <a class="text-link" href="#delivery">See how delivery is controlled <span aria-hidden="true">↓</span></a>
-        </div>
-      </section>
-
-      <section class="section delivery" id="delivery">
-        <div class="section-marker section-marker-light reveal"><span>04 / Delivery</span><i></i></div>
-        <div class="delivery-heading reveal">
-          <h2>Clear ownership.<br />Measurable progress.</h2>
-          <p>You work with one accountable ICE AI lead. We bring in trusted specialists when the project needs them.</p>
-        </div>
-
-        <div class="delivery-grid reveal">
-          <article>
-            <span>01</span>
-            <h3>Evidence<br />before scale</h3>
-            <p>We agree the baseline, test cases and measures before building a proof of concept.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Clear success<br />criteria</h3>
-            <p>Each stage has an agreed output, owner and acceptance point.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Operational<br />readiness</h3>
-            <p>Monitoring, support and exception handling are planned before go-live.</p>
-          </article>
-          <article>
-            <span>04</span>
-            <h3>Your capability<br />at handover</h3>
-            <p>Your team receives the documentation, controls and training needed to run the solution.</p>
-          </article>
-        </div>
-
-        <div class="support-band reveal">
-          <div>
-            <p class="support-label">After go-live</p>
-            <h3>Keep the solution useful.</h3>
-          </div>
-          <p>Optional support is scoped per solution. We can monitor performance, review outputs and adapt the system as your work changes.</p>
-        </div>
-      </section>
-
-      <section class="section contact" id="contact">
-        <div class="section-marker reveal"><span>05 / Start a conversation</span><i></i></div>
-        <div class="contact-grid">
-          <div class="contact-copy reveal">
-            <h2>Bring us one<br />business challenge.</h2>
-            <p class="section-intro">
-              Tell us where work is getting stuck. In 30 minutes, we will explore the problem and agree a sensible next step.
-            </p>
-            <div class="leave-with">
-              <h3>You will leave with:</h3>
-              <ul>
-                <li>A clearer view of the problem</li>
-                <li>A realistic next step</li>
-                <li>No obligation and no tool pitch</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="booking-panel reveal" hidden>
-            <h3>Choose a time that works.</h3>
-            <p>See the available 30-minute slots and book your free assessment call.</p>
-            <a class="button button-signal" href="#contact" data-booking-link>
-              View available times
-              <svg class="icon-arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" /></svg>
-            </a>
-            <p class="email-fallback">Prefer email? <a href="mailto:hello@ice-ai.co.uk" data-email>hello@ice-ai.co.uk</a></p>
-          </div>
-
-          <form class="contact-form reveal" novalidate>
-            <label>
-              <span>Name</span>
-              <input type="text" name="name" autocomplete="name" required />
-            </label>
-            <label>
-              <span>Work email</span>
-              <input type="email" name="email" autocomplete="email" required />
-            </label>
-            <label>
-              <span>Company</span>
-              <input type="text" name="company" autocomplete="organization" required />
-            </label>
-            <label>
-              <span>What would you like to improve?</span>
-              <textarea name="challenge" rows="3" required></textarea>
-            </label>
-            <label class="consent-row">
-              <input type="checkbox" name="consent" required />
-              <span>I'm happy to be contacted about this enquiry.</span>
-            </label>
-            <button class="button button-signal form-submit" type="submit">
-              Request a free assessment call
-              <svg class="icon-arrow" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M3 10h13M11 5l5 5-5 5" />
-              </svg>
-            </button>
-            <p class="form-status" role="status" aria-live="polite" tabindex="-1" hidden>
-              This form is not connected yet. Please use the email link below to get in touch.
-            </p>
-            <p class="email-fallback">
-              Prefer email? <a href="mailto:hello@ice-ai.co.uk" data-email>hello@ice-ai.co.uk</a>
-            </p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-brand">
-        <a class="wordmark" href="#top" data-brand>ICE AI</a>
-        <p>Make AI pay its way.</p>
-      </div>
-      <nav aria-label="Footer navigation">
-        <a href="manufacturing.html">Manufacturing</a>
-        <a href="service-businesses.html">Service businesses</a>
-        <a href="professional-services.html">Professional services</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-      </nav>
-      <p>© <span data-year>2026</span> <span data-brand>ICE AI</span>. All rights reserved.</p>
-    </footer>
-  </body>
-</html>
+setup()
+$('tiles').innerHTML=list.map(([[name,desc,d]])=>'<a href="#ai-for-'+slug(name)+'">'+icon(d)+'<h3>'+name+' ↗</h3><p>'+desc+'</p></a>').join('')
+const startingPoints=[["Paper shift logs","Separate shift diary","Linked machine history"],["Free-text defect notes","Separate quality registers","Linked inspection records"],["Printed instructions","Multiple document portals","Controlled procedure library"],["Email briefs","Separate project templates","Linked briefs and projects"],["Scattered comments","Separate proofing tools","Versioned review history"],["Visual file checks","Separate export tools","Integrated media plan"],["Email checklists","Separate client portals","Linked client records"],["Handwritten actions","Separate task trackers","Linked meeting records"],["Informal scope checks","Separate billing tools","Linked contracts and tasks"],["Phone bookings","Separate booking diary","Linked job histories"],["Paper job sheets","Separate reporting app","Linked service records"],["Photos in messages","Standalone job app","Structured job evidence"],["Paper receipts","Separate transport records","Linked shipment evidence"],["Phone updates","Standalone tracking portal","Live arrival data"],["Manual tariff checks","Separate invoice systems","Matched journey data"],["Free-text return slips","Separate returns platform","Linked sales and returns"],["Supplier spreadsheets","Separate channel listings","Synced catalogue"],["Manual status checks","Separate carrier portals","Live fulfilment events"]];const stories=[["Two stops. One recurring fault?","The incoming supervisor needs to know whether the same fault returned after maintenance. A total alone hides the sequence.","Compare two weeks of handovers with the machine log. Check whether the draft preserves both stop times and the action taken between them.","Reject any time saving that comes at the cost of a missed stop or an invented cause."],["One defect, two descriptions","Quality engineers search the register for “edge damage” and miss similar incidents logged under different names.","Ask two inspectors to label a month of reports independently. Check proposed matches against their agreed list, including unrelated defects from the same station.","Require a quality lead to confirm every link before combining records."],["Which checklist is current?","A new starter can find three versions of the same procedure. The newest upload may still be a draft.","Test common questions against the controlled document register. Include one withdrawn instruction and one unanswered question.","Only accept answers that cite the released revision. Route gaps to the document owner."],["Can the studio start on Monday?","A producer has a deadline and a budget, but missing channel requirements could force the designer to repeat the work.","Replay ten briefs using only the information available on day one. Compare the proposed questions with the first round of client clarifications.","Check that the producer catches genuine blockers without asking clients for information already supplied."],["Which changes has the client approved?","The designer receives conflicting instructions across email and review threads. Acting on the wrong comment costs another proof cycle.","Reconstruct three projects with multiple reviewers. Compare each proposed action with the final signed proof and the version it referred to.","Keep disputed changes out of the production queue until the account lead resolves them."],["Is every placement covered?","A campaign can appear complete in the asset folder while a paid placement still lacks a usable file.","Check the delivery pack against the media plan. Include a correctly named file with the wrong aspect ratio and a video with clipped subtitles.","Require the producer to review flagged frames and verify every mandatory placement before release."],["What is holding up a new client?","The engagement is signed, yet a missing contact record prevents the team from assigning responsibility and scheduling work.","Replay a sample of completed files with identifying details removed. Check the proposed list of gaps against the onboarding lead’s assessment.","Count unnecessary document requests alongside missed requirements."],["Who owns the next action?","Meeting notes mix commitments with suggestions. A task can disappear when no one accepts responsibility.","Use approved meeting notes and compare extracted owners and dates with the chair’s action register. Include a proposal that was explicitly declined.","Leave missing owners blank and ask the chair to confirm assignments before publishing."],["Has the work moved beyond the agreement?","A small change in reporting frequency can turn a monthly deliverable into a recurring cost that the fee never covered.","Compare recent change requests with the scope in force on each date. Include agreed amendments and requests that were already covered.","Have the engagement lead validate every potential variation before discussing fees."],["Can the engineer get through the door?","A job can fit the diary and still fail because the dispatcher missed a site access restriction in the enquiry.","Replay bookings that led to repeat visits alongside successful calls. Compare the proposed slots with access notes and travel time.","Count avoidable failed visits separately from delays outside the dispatcher’s control."],["When is a completed visit ready to bill?","The engineer has finished the repair, but the office needs evidence of the test and the customer’s acceptance before invoicing.","Compare a week of mobile notes with signed reports. Check asset identifiers, test results and missing signatures before measuring admin time.","Keep incomplete jobs on hold. A draft report cannot substitute for customer sign-off."],["Is the £200 monthly licence earning its keep?","The app costs £2,400 per year. A replacement only makes sense if it covers essential work and costs less to operate.","Run one crew on both tools for a week. Test poor connectivity, repeat uploads, signature retrieval and export of historical evidence.","Compare annual fees with build, migration, support and storage costs. Keep the licence if the alternative fails an essential test."],["Can this load be invoiced?","A signed delivery receipt and the dispatch manifest disagree. The billing team needs the exception before it raises the invoice.","Replay clean receipts, partial deliveries and illegible scans. Compare the flagged discrepancies with the transport desk’s confirmed cases.","Measure false holds as well as missed shortages. Leave disputed quantities with dispatch."],["Can dispatch still save the slot?","A truck is due after the receiving desk closes. The important question is whether dispatch has enough notice to rearrange delivery.","Replay a week of journeys using only updates available at the time. Check how early each useful warning would have reached dispatch.","Track unnecessary alerts and require confirmation before promising a new customer slot."],["Was waiting time charged twice?","Two lines refer to the same trailer and time window. They could represent a duplicate or legitimately separate services.","Match historical charges to gate timestamps and agreed tariffs. Include a split charge that finance has already validated.","Count confirmed overcharges and investigation time. Finance decides whether to challenge the invoice."],["Why is this product coming back?","Several shoppers describe a similar fit issue in different words. The buyer needs to know whether one size is overrepresented.","Group returns by size and batch, then divide by units sold from the same cohort. Check a sample of comments against the proposed categories.","Compare rates after the returns window closes. Do not change a size guide on raw counts alone."],["A decimal point changes the delivery cost","An incorrect product weight can push an item into a different shipping band and affect every order placed before correction.","Check supplier records against live listings. Include a unit conversion, a pack of ten and an item with separate net and gross weights.","Verify each discrepancy against the source before changing the catalogue."],["Has the parcel actually left?","A label has been printed, but the customer wants to know whether the carrier has collected their order.","Replay enquiries at different stages of dispatch. Compare each draft answer with the carrier events available when the question arrived.","Never describe a parcel as collected without supporting evidence. Check repeat contacts and staff corrections."]]
+const colours=['#1546b6','#67349c','#16587a','#006752','#91411b','#962756'],wash=['#e6eeff','#f4ebff','#e2f5fc','#ddf9ef','#fff0df','#ffeaf3']
+const targets=[[0,3,8],[0,9,5],[3,12,14],[0,9,10],[9,12,15],[15,0,9]]
+let highlight=-1
+function paint(el,i){el.style.setProperty('--colour',colours[i]);el.style.setProperty('--wash',wash[i])}
+Array.from($('tiles').children).forEach(paint)
+function showStory(i,k){
+let [[name,desc,d],...jobs]=list[i]
+let [title,sample,process,result,measure]=jobs[k]
+let [headline,problem,test,rule]=stories[i*3+k]
+let target=targets[i][k],group=groups[i*6+Math.floor(target/3)],ideas=group[1+target%3]
+document.title=title+' | AI for '+name+' | ICE AI'
+paint($('sector'),i)
+$('sector').innerHTML=`<div class="cover"><div class="wrap"><a href="#industries">← All industries</a>${icon(d)}<h1>AI for ${name.toLowerCase()}</h1><p>${desc}</p></div></div>
+<div class="wrap story"><small>Illustrative case studies · Choose a challenge</small><div id="caseTabs" class="tabs"></div>
+<div id="caseBody"><div class="split"><div><small>0${k+1} / ${group[0]}</small><h2>${headline}</h2><p>${problem}</p></div>
+<aside><small>Illustrative scenario</small><p>${sample}</p></aside></div>
+<h3>How the process evolves</h3><p>Choose the stage that best describes your process to see what you could test next.</p>
+<div class="ladder">${levels.map((level,n)=>`<div class="rung"><small>0${n+1} · ${level}</small><h3>${startingPoints[i*3+k][n]}</h3><p>${ideas[n+1]}.</p><a href="#demo-${i}-${k}-${n}">Explore this stage →</a></div>`).join('')}</div>
+<div class="split"><div><h3>How to run a pilot</h3><p>${test}</p></div><aside><small>Example outcome for review</small><p>${result}</p></aside></div>
+<div class="pilot"><div><small>What to measure</small><strong>${measure}</strong></div><div><small>Decision rule</small><p>${rule}</p></div></div>
+<div class="actions"><a class="btn" href="mailto:hello@ice-ai.co.uk?subject=${encodeURIComponent(name+' pilot — '+title)}">Discuss this pilot ↗</a><a href="#industries">Explore other industries →</a></div></div></div>`
+options('caseTabs',jobs.map(r=>r[0]),k,x=>{if(k!==x)location.hash='ai-for-'+slug(name)+'/'+(x+1)})
+animate($('caseBody'))
+}
+function route(){
+let hash=location.hash.slice(1),[section,page]=hash.split('/'),i=list.findIndex(v=>'ai-for-'+slug(v[0][0])===section)
+document.querySelector('main').hidden=i>=0
+$('sector').hidden=i<0
+if(i>=0){
+showStory(i,['1','2','3'].includes(page)?Number(page)-1:0)
+if(page)$('caseTabs').scrollIntoView({block:'start'});else scrollTo(0,0)
+}else{
+document.title='ICE AI | Identify. Create. Execute.'
+let match=hash.match(/^demo-([0-5])-([0-2])(?:-([0-2]))?$/)
+if(match){industry=+match[1];model=industry;let idx=targets[industry][+match[2]];fn=Math.floor(idx/3);highlight=industry*18+idx;if(match[3]!==undefined)memory[industry*6+fn]=+match[3];setup();if(size>=0)show();else{$('mapView').hidden=true;$('setup').hidden=false;$('warn').textContent='Choose your team size to view '+list[industry][+match[2]+1][0].toLowerCase()+'.'}hash='finder'}
+if($(hash))$(hash).scrollIntoView();else scrollTo(0,0)
+}}
+window.onhashchange=route;route()
+</script></html>
